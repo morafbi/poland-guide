@@ -1,0 +1,1500 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="morafbi guides tvprofil+ipko" source-info-name="tvprofil.com/tvprogram + epgshare01 AL1">
+  <channel id="HBO.pl">
+    <display-name>HBO Poland</display-name>
+  </channel>
+  <channel id="HBO2.pl">
+    <display-name>HBO 2 Poland</display-name>
+  </channel>
+  <channel id="HBO3.pl">
+    <display-name>HBO 3 Poland</display-name>
+  </channel>
+  <channel id="Cinemax.pl">
+    <display-name>Cinemax Poland</display-name>
+  </channel>
+  <channel id="Cinemax2.pl">
+    <display-name>Cinemax 2 Poland</display-name>
+  </channel>
+  <channel id="CanalPlusPremium.pl">
+    <display-name>CANAL+ Premium Poland</display-name>
+  </channel>
+  <channel id="CanalPlusFilm.pl">
+    <display-name>CANAL+ Film Poland</display-name>
+  </channel>
+  <channel id="CanalPlusSeriale.pl">
+    <display-name>CANAL+ Seriale Poland</display-name>
+  </channel>
+  <channel id="CanalPlus360.pl">
+    <display-name>CANAL+ 360 Poland</display-name>
+  </channel>
+  <channel id="AleKino.pl">
+    <display-name>Ale Kino+ Poland</display-name>
+  </channel>
+  <programme start="20261129020500 +0200" stop="20261129040000 +0200" channel="HBO.pl">
+    <title lang="en">Snerting</title>
+    <date>2024</date>
+    <desc lang="en">Snerting (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129040000 +0200" stop="20261129050000 +0200" channel="HBO.pl">
+    <title lang="en">Pozłacany wiek 4, odc. 5</title>
+    <desc lang="en">Pozłacany wiek 4, odc. 5 | tvprofil</desc>
+  </programme>
+  <programme start="20261129050000 +0200" stop="20261129070000 +0200" channel="HBO.pl">
+    <title lang="en">On Swift Horses</title>
+    <date>2024</date>
+    <desc lang="en">On Swift Horses (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129070000 +0200" stop="20261129082000 +0200" channel="HBO.pl">
+    <title lang="en">Upon Entry</title>
+    <date>2022</date>
+    <desc lang="en">Upon Entry (2022) | tvprofil</desc>
+  </programme>
+  <programme start="20261129082000 +0200" stop="20261129094500 +0200" channel="HBO.pl">
+    <title lang="en">The Emoji Movie</title>
+    <date>2017</date>
+    <desc lang="en">The Emoji Movie (2017) | tvprofil</desc>
+  </programme>
+  <programme start="20261129094500 +0200" stop="20261129115000 +0200" channel="HBO.pl">
+    <title lang="en">P.S. I Love You</title>
+    <date>2007</date>
+    <desc lang="en">P.S. I Love You (2007) | tvprofil</desc>
+  </programme>
+  <programme start="20261129115000 +0200" stop="20261129133000 +0200" channel="HBO.pl">
+    <title lang="en">Eleanor the Great</title>
+    <date>2025</date>
+    <desc lang="en">Eleanor the Great (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129133000 +0200" stop="20261129145500 +0200" channel="HBO.pl">
+    <title lang="en">Fantastic Mr. Fox</title>
+    <date>2009</date>
+    <desc lang="en">Fantastic Mr. Fox (2009) | tvprofil</desc>
+  </programme>
+  <programme start="20261129145500 +0200" stop="20261129163500 +0200" channel="HBO.pl">
+    <title lang="en">The Breadwinner</title>
+    <date>2026</date>
+    <desc lang="en">The Breadwinner (2026) | tvprofil</desc>
+  </programme>
+  <programme start="20261129163500 +0200" stop="20261129184500 +0200" channel="HBO.pl">
+    <title lang="en">La grazia</title>
+    <date>2025</date>
+    <desc lang="en">La grazia (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129184500 +0200" stop="20261129210000 +0200" channel="HBO.pl">
+    <title lang="en">Bohemian Rhapsody</title>
+    <date>2018</date>
+    <desc lang="en">Bohemian Rhapsody (2018) | tvprofil</desc>
+  </programme>
+  <programme start="20261129210000 +0200" stop="20261129231500 +0200" channel="HBO.pl">
+    <title lang="en">After the Hunt</title>
+    <date>2025</date>
+    <desc lang="en">After the Hunt (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129231500 +0200" stop="20261130011500 +0200" channel="HBO.pl">
+    <title lang="en">The Batman</title>
+    <date>2022</date>
+    <desc lang="en">The Batman (2022) | tvprofil</desc>
+  </programme>
+  <programme start="20261129021500 +0200" stop="20261129035000 +0200" channel="HBO2.pl">
+    <title lang="en">Nightbitch</title>
+    <date>2024</date>
+    <desc lang="en">Nightbitch (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129035000 +0200" stop="20261129052500 +0200" channel="HBO2.pl">
+    <title lang="en">He Went That Way</title>
+    <date>2023</date>
+    <desc lang="en">He Went That Way (2023) | tvprofil</desc>
+  </programme>
+  <programme start="20261129052500 +0200" stop="20261129070000 +0200" channel="HBO2.pl">
+    <title lang="en">The Fountain</title>
+    <date>2006</date>
+    <desc lang="en">The Fountain (2006) | tvprofil</desc>
+  </programme>
+  <programme start="20261129070000 +0200" stop="20261129083500 +0200" channel="HBO2.pl">
+    <title lang="en">DJ Ahmet</title>
+    <date>2025</date>
+    <desc lang="en">DJ Ahmet (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129083500 +0200" stop="20261129085000 +0200" channel="HBO2.pl">
+    <title lang="en">Legend of the Boneknapper Dragon</title>
+    <date>2010</date>
+    <desc lang="en">Legend of the Boneknapper Dragon (2010) | tvprofil</desc>
+  </programme>
+  <programme start="20261129085000 +0200" stop="20261129110500 +0200" channel="HBO2.pl">
+    <title lang="en">Noah</title>
+    <date>2014</date>
+    <desc lang="en">Noah (2014) | tvprofil</desc>
+  </programme>
+  <programme start="20261129110500 +0200" stop="20261129124000 +0200" channel="HBO2.pl">
+    <title lang="en">Queen Rock Montreal: The IMAX Experience</title>
+    <date>2024</date>
+    <desc lang="en">Queen Rock Montreal: The IMAX Experience (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129124000 +0200" stop="20261129145000 +0200" channel="HBO2.pl">
+    <title lang="en">Blackkklansman</title>
+    <date>2018</date>
+    <desc lang="en">Blackkklansman (2018) | tvprofil</desc>
+  </programme>
+  <programme start="20261129145000 +0200" stop="20261129163500 +0200" channel="HBO2.pl">
+    <title lang="en">Friedas Fall</title>
+    <date>2024</date>
+    <desc lang="en">Friedas Fall (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129163500 +0200" stop="20261129170000 +0200" channel="HBO2.pl">
+    <title lang="en">Scared Shrekless</title>
+    <date>2010</date>
+    <desc lang="en">Scared Shrekless (2010) | tvprofil</desc>
+  </programme>
+  <programme start="20261129170000 +0200" stop="20261129184000 +0200" channel="HBO2.pl">
+    <title lang="en">Problemista</title>
+    <date>2023</date>
+    <desc lang="en">Problemista (2023) | tvprofil</desc>
+  </programme>
+  <programme start="20261129184000 +0200" stop="20261129203000 +0200" channel="HBO2.pl">
+    <title lang="en">You're Cordially Invited</title>
+    <date>2025</date>
+    <desc lang="en">You're Cordially Invited (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129203000 +0200" stop="20261129220500 +0200" channel="HBO2.pl">
+    <title lang="en">The Fountain</title>
+    <date>2006</date>
+    <desc lang="en">The Fountain (2006) | tvprofil</desc>
+  </programme>
+  <programme start="20261129220500 +0200" stop="20261129234000 +0200" channel="HBO2.pl">
+    <title lang="en">The Hangover Part III</title>
+    <date>2013</date>
+    <desc lang="en">The Hangover Part III (2013) | tvprofil</desc>
+  </programme>
+  <programme start="20261129234000 +0200" stop="20261130014000 +0200" channel="HBO2.pl">
+    <title lang="en">O Agente Secreto</title>
+    <date>2025</date>
+    <desc lang="en">O Agente Secreto (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129002500 +0200" stop="20261129010000 +0200" channel="HBO3.pl">
+    <title lang="en">Hacks 5, odc. 7</title>
+    <desc lang="en">Hacks 5, odc. 7 | tvprofil</desc>
+  </programme>
+  <programme start="20261129010000 +0200" stop="20261129013500 +0200" channel="HBO3.pl">
+    <title lang="en">Hacks 5, odc. 8</title>
+    <desc lang="en">Hacks 5, odc. 8 | tvprofil</desc>
+  </programme>
+  <programme start="20261129013500 +0200" stop="20261129032500 +0200" channel="HBO3.pl">
+    <title lang="en">Mortal Kombat</title>
+    <desc lang="en">Mortal Kombat | tvprofil</desc>
+  </programme>
+  <programme start="20261129032500 +0200" stop="20261129052000 +0200" channel="HBO3.pl">
+    <title lang="en">Mortal Kombat 2</title>
+    <desc lang="en">Mortal Kombat 2 | tvprofil</desc>
+  </programme>
+  <programme start="20261129052000 +0200" stop="20261129061000 +0200" channel="HBO3.pl">
+    <title lang="en">Chętni na seks, odc. 6</title>
+    <desc lang="en">Chętni na seks, odc. 6 | tvprofil</desc>
+  </programme>
+  <programme start="20261129061000 +0200" stop="20261129070000 +0200" channel="HBO3.pl">
+    <title lang="en">Donald Trump - A Faking It Special</title>
+    <date>2020</date>
+    <desc lang="en">Donald Trump - A Faking It Special (2020) | tvprofil</desc>
+  </programme>
+  <programme start="20261129070000 +0200" stop="20261129090500 +0200" channel="HBO3.pl">
+    <title lang="en">Król Artur: Legenda miecza</title>
+    <desc lang="en">Król Artur: Legenda miecza | tvprofil</desc>
+  </programme>
+  <programme start="20261129090500 +0200" stop="20261129112500 +0200" channel="HBO3.pl">
+    <title lang="en">Maze Runner: The Death Cure</title>
+    <date>2018</date>
+    <desc lang="en">Maze Runner: The Death Cure (2018) | tvprofil</desc>
+  </programme>
+  <programme start="20261129112500 +0200" stop="20261129115000 +0200" channel="HBO3.pl">
+    <title lang="en">Rozwód 2, odc. 3, Night Moves</title>
+    <desc lang="en">Rozwód 2, odc. 3, Night Moves | tvprofil</desc>
+  </programme>
+  <programme start="20261129115000 +0200" stop="20261129122500 +0200" channel="HBO3.pl">
+    <title lang="en">Rozwód 2, odc. 3, Happy Now?</title>
+    <desc lang="en">Rozwód 2, odc. 3, Happy Now? | tvprofil</desc>
+  </programme>
+  <programme start="20261129122500 +0200" stop="20261129141000 +0200" channel="HBO3.pl">
+    <title lang="en">Focus, kryminalna, Argentyna/USA 2015</title>
+    <desc lang="en">Focus, kryminalna, Argentyna/USA 2015 | tvprofil</desc>
+  </programme>
+  <programme start="20261129141000 +0200" stop="20261129161500 +0200" channel="HBO3.pl">
+    <title lang="en">Kaskader</title>
+    <desc lang="en">Kaskader | tvprofil</desc>
+  </programme>
+  <programme start="20261129161500 +0200" stop="20261129181500 +0200" channel="HBO3.pl">
+    <title lang="en">Kolejna zwyczajna przysługa, czarna komedia, USA 2025</title>
+    <desc lang="en">Kolejna zwyczajna przysługa, czarna komedia, USA 2025 | tvprofil</desc>
+  </programme>
+  <programme start="20261129181500 +0200" stop="20261129191500 +0200" channel="HBO3.pl">
+    <title lang="en">Outlander 2, odc. 7, Krew z krwi</title>
+    <desc lang="en">Outlander 2, odc. 7, Krew z krwi | tvprofil</desc>
+  </programme>
+  <programme start="20261129191500 +0200" stop="20261129200500 +0200" channel="HBO3.pl">
+    <title lang="en">Gorąca rywalizacja 1, odc. 3</title>
+    <desc lang="en">Gorąca rywalizacja 1, odc. 3 | tvprofil</desc>
+  </programme>
+  <programme start="20261129200500 +0200" stop="20261129205500 +0200" channel="HBO3.pl">
+    <title lang="en">Amerykański zakładnik 1, odc. 4</title>
+    <desc lang="en">Amerykański zakładnik 1, odc. 4 | tvprofil</desc>
+  </programme>
+  <programme start="20261129205500 +0200" stop="20261129220000 +0200" channel="HBO3.pl">
+    <title lang="en">Pozłacany wiek 4, odc. 4, serial, kostiumowy</title>
+    <desc lang="en">Pozłacany wiek 4, odc. 4, serial, kostiumowy | tvprofil</desc>
+  </programme>
+  <programme start="20261129220000 +0200" stop="20261129225000 +0200" channel="HBO3.pl">
+    <title lang="en">Chętni na seks, odc. 6</title>
+    <desc lang="en">Chętni na seks, odc. 6 | tvprofil</desc>
+  </programme>
+  <programme start="20261129225000 +0200" stop="20261129233500 +0200" channel="HBO3.pl">
+    <title lang="en">Nocny lot 2, odc. 3</title>
+    <desc lang="en">Nocny lot 2, odc. 3 | tvprofil</desc>
+  </programme>
+  <programme start="20261129233500 +0200" stop="20261130013500 +0200" channel="HBO3.pl">
+    <title lang="en">Nocny lot 2, odc. 4</title>
+    <desc lang="en">Nocny lot 2, odc. 4 | tvprofil</desc>
+  </programme>
+  <programme start="20261129010000 +0200" stop="20261129015500 +0200" channel="Cinemax.pl">
+    <title lang="en">Prawo ulicy: Undertow 2, odc. 5, serial kryminalny</title>
+    <desc lang="en">Prawo ulicy: Undertow 2, odc. 5, serial kryminalny | tvprofil</desc>
+  </programme>
+  <programme start="20261129015500 +0200" stop="20261129025500 +0200" channel="Cinemax.pl">
+    <title lang="en">Prawo ulicy: All Prologue 2, odc. 6, serial kryminalny</title>
+    <desc lang="en">Prawo ulicy: All Prologue 2, odc. 6, serial kryminalny | tvprofil</desc>
+  </programme>
+  <programme start="20261129025500 +0200" stop="20261129045500 +0200" channel="Cinemax.pl">
+    <title lang="en">Slumdog Millionaire</title>
+    <date>2008</date>
+    <desc lang="en">Slumdog Millionaire (2008) | tvprofil</desc>
+  </programme>
+  <programme start="20261129045500 +0200" stop="20261129051500 +0200" channel="Cinemax.pl">
+    <title lang="en">Hafekasi</title>
+    <date>2023</date>
+    <desc lang="en">Hafekasi (2023) | tvprofil</desc>
+  </programme>
+  <programme start="20261129051500 +0200" stop="20261129064500 +0200" channel="Cinemax.pl">
+    <title lang="en">La lucha</title>
+    <date>2025</date>
+    <desc lang="en">La lucha (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129064500 +0200" stop="20261129070000 +0200" channel="Cinemax.pl">
+    <title lang="en">Nube</title>
+    <date>2023</date>
+    <desc lang="en">Nube (2023) | tvprofil</desc>
+  </programme>
+  <programme start="20261129070000 +0200" stop="20261129085000 +0200" channel="Cinemax.pl">
+    <title lang="en">American Made</title>
+    <date>2017</date>
+    <desc lang="en">American Made (2017) | tvprofil</desc>
+  </programme>
+  <programme start="20261129085000 +0200" stop="20261129103500 +0200" channel="Cinemax.pl">
+    <title lang="en">The Kidnapping of Arabella</title>
+    <date>2025</date>
+    <desc lang="en">The Kidnapping of Arabella (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129103500 +0200" stop="20261129123000 +0200" channel="Cinemax.pl">
+    <title lang="en">Total Recall</title>
+    <date>2012</date>
+    <desc lang="en">Total Recall (2012) | tvprofil</desc>
+  </programme>
+  <programme start="20261129123000 +0200" stop="20261129140500 +0200" channel="Cinemax.pl">
+    <title lang="en">Hore je nebo, v doline som ja</title>
+    <date>2024</date>
+    <desc lang="en">Hore je nebo, v doline som ja (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129140500 +0200" stop="20261129153500 +0200" channel="Cinemax.pl">
+    <title lang="en">Familiar Touch</title>
+    <date>2024</date>
+    <desc lang="en">Familiar Touch (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129153500 +0200" stop="20261129172000 +0200" channel="Cinemax.pl">
+    <title lang="en">Rien à déclarer</title>
+    <date>2010</date>
+    <desc lang="en">Rien à déclarer (2010) | tvprofil</desc>
+  </programme>
+  <programme start="20261129172000 +0200" stop="20261129191000 +0200" channel="Cinemax.pl">
+    <title lang="en">The Kidnapping of Arabella</title>
+    <date>2025</date>
+    <desc lang="en">The Kidnapping of Arabella (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129191000 +0200" stop="20261129210000 +0200" channel="Cinemax.pl">
+    <title lang="en">American Made</title>
+    <date>2017</date>
+    <desc lang="en">American Made (2017) | tvprofil</desc>
+  </programme>
+  <programme start="20261129210000 +0200" stop="20261129224000 +0200" channel="Cinemax.pl">
+    <title lang="en">Rocky V</title>
+    <date>1990</date>
+    <desc lang="en">Rocky V (1990) | tvprofil</desc>
+  </programme>
+  <programme start="20261129224000 +0200" stop="20261130004000 +0200" channel="Cinemax.pl">
+    <title lang="en">Kingsman: The Golden Circle</title>
+    <date>2017</date>
+    <desc lang="en">Kingsman: The Golden Circle (2017) | tvprofil</desc>
+  </programme>
+  <programme start="20261129010500 +0200" stop="20261129030500 +0200" channel="Cinemax2.pl">
+    <title lang="en">Hamlet</title>
+    <date>2024</date>
+    <desc lang="en">Hamlet (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129030500 +0200" stop="20261129052000 +0200" channel="Cinemax2.pl">
+    <title lang="en">Foxcatcher</title>
+    <date>2014</date>
+    <desc lang="en">Foxcatcher (2014) | tvprofil</desc>
+  </programme>
+  <programme start="20261129052000 +0200" stop="20261129070000 +0200" channel="Cinemax2.pl">
+    <title lang="en">Mikado</title>
+    <date>2024</date>
+    <desc lang="en">Mikado (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129070000 +0200" stop="20261129085500 +0200" channel="Cinemax2.pl">
+    <title lang="en">Quai d'Orsay</title>
+    <date>2013</date>
+    <desc lang="en">Quai d'Orsay (2013) | tvprofil</desc>
+  </programme>
+  <programme start="20261129085500 +0200" stop="20261129092000 +0200" channel="Cinemax2.pl">
+    <title lang="en">Eina</title>
+    <date>2023</date>
+    <desc lang="en">Eina (2023) | tvprofil</desc>
+  </programme>
+  <programme start="20261129092000 +0200" stop="20261129110000 +0200" channel="Cinemax2.pl">
+    <title lang="en">Panoptikoni</title>
+    <date>2024</date>
+    <desc lang="en">Panoptikoni (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129110000 +0200" stop="20261129130000 +0200" channel="Cinemax2.pl">
+    <title lang="en">The Sparrow in the Chimney</title>
+    <date>2024</date>
+    <desc lang="en">The Sparrow in the Chimney (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129130000 +0200" stop="20261129142500 +0200" channel="Cinemax2.pl">
+    <title lang="en">Liar Liar</title>
+    <date>1997</date>
+    <desc lang="en">Liar Liar (1997) | tvprofil</desc>
+  </programme>
+  <programme start="20261129142500 +0200" stop="20261129162000 +0200" channel="Cinemax2.pl">
+    <title lang="en">Nueve Reinas</title>
+    <date>2000</date>
+    <desc lang="en">Nueve Reinas (2000) | tvprofil</desc>
+  </programme>
+  <programme start="20261129162000 +0200" stop="20261129180000 +0200" channel="Cinemax2.pl">
+    <title lang="en">Soft Leaves</title>
+    <date>2025</date>
+    <desc lang="en">Soft Leaves (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129180000 +0200" stop="20261129193500 +0200" channel="Cinemax2.pl">
+    <title lang="en">Panoptikoni</title>
+    <date>2024</date>
+    <desc lang="en">Panoptikoni (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129193500 +0200" stop="20261129213000 +0200" channel="Cinemax2.pl">
+    <title lang="en">Quai d'Orsay</title>
+    <date>2013</date>
+    <desc lang="en">Quai d'Orsay (2013) | tvprofil</desc>
+  </programme>
+  <programme start="20261129213000 +0200" stop="20261129232500 +0200" channel="Cinemax2.pl">
+    <title lang="en">White Snail</title>
+    <date>2025</date>
+    <desc lang="en">White Snail (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129232500 +0200" stop="20261130012500 +0200" channel="Cinemax2.pl">
+    <title lang="en">Urchin</title>
+    <date>2025</date>
+    <desc lang="en">Urchin (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129001000 +0200" stop="20261129014500 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">Drop</title>
+    <date>2025</date>
+    <desc lang="en">Drop (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129014500 +0200" stop="20261129032000 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">Protector</title>
+    <date>2025</date>
+    <desc lang="en">Protector (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129032000 +0200" stop="20261129051000 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">Wielka Warszawska</title>
+    <date>2025</date>
+    <desc lang="en">Wielka Warszawska (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129051000 +0200" stop="20261129054000 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">Wolna krowa</title>
+    <date>2023</date>
+    <desc lang="en">Wolna krowa (2023) | tvprofil</desc>
+  </programme>
+  <programme start="20261129054000 +0200" stop="20261129070000 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">Rave</title>
+    <date>2024</date>
+    <desc lang="en">Rave (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129070000 +0200" stop="20261129071500 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">Łapu-Capu</title>
+    <desc lang="en">Łapu-Capu | tvprofil</desc>
+  </programme>
+  <programme start="20261129071500 +0200" stop="20261129083500 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">Fleak. Futrzak i ja</title>
+    <desc lang="en">Fleak. Futrzak i ja | tvprofil</desc>
+  </programme>
+  <programme start="20261129083500 +0200" stop="20261129100000 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">Gracie &amp; Pedro: Pets to the Rescue</title>
+    <date>2024</date>
+    <desc lang="en">Gracie &amp; Pedro: Pets to the Rescue (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129100000 +0200" stop="20261129114000 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">Woodwalkers 2</title>
+    <date>2026</date>
+    <desc lang="en">Woodwalkers 2 (2026) | tvprofil</desc>
+  </programme>
+  <programme start="20261129114000 +0200" stop="20261129132500 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">Yek tasadef sadeh</title>
+    <date>2025</date>
+    <desc lang="en">Yek tasadef sadeh (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129132500 +0200" stop="20261129151000 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">Letters to Juliet</title>
+    <date>2010</date>
+    <desc lang="en">Letters to Juliet (2010) | tvprofil</desc>
+  </programme>
+  <programme start="20261129151000 +0200" stop="20261129154000 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">The Office PL 6, odc. 7, Regan, mamy problem</title>
+    <desc lang="en">The Office PL 6, odc. 7, Regan, mamy problem | tvprofil</desc>
+  </programme>
+  <programme start="20261129154000 +0200" stop="20261129161000 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">The Office PL 6, odc. 8, Podsumowanie kwartału</title>
+    <desc lang="en">The Office PL 6, odc. 8, Podsumowanie kwartału | tvprofil</desc>
+  </programme>
+  <programme start="20261129161000 +0200" stop="20261129175500 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">C'était mieux demain</title>
+    <date>2025</date>
+    <desc lang="en">C'était mieux demain (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129175500 +0200" stop="20261129182500 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">Wstęp do meczu</title>
+    <desc lang="en">Wstęp do meczu | tvprofil</desc>
+  </programme>
+  <programme start="20261129182500 +0200" stop="20261129203500 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">Legia Warszawa - Wieczysta Kraków, 16. kolejka Ekstraklasy</title>
+    <desc lang="en">Legia Warszawa - Wieczysta Kraków, 16. kolejka Ekstraklasy | tvprofil</desc>
+  </programme>
+  <programme start="20261129203500 +0200" stop="20261129222500 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">Pompeii</title>
+    <date>2014</date>
+    <desc lang="en">Pompeii (2014) | tvprofil</desc>
+  </programme>
+  <programme start="20261129222500 +0200" stop="20261130002500 +0200" channel="CanalPlusPremium.pl">
+    <title lang="en">Shelter</title>
+    <date>2026</date>
+    <desc lang="en">Shelter (2026) | tvprofil</desc>
+  </programme>
+  <programme start="20261129004000 +0200" stop="20261129021500 +0200" channel="CanalPlusFilm.pl">
+    <title lang="en">Armor</title>
+    <date>2024</date>
+    <desc lang="en">Armor (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129021500 +0200" stop="20261129040500 +0200" channel="CanalPlusFilm.pl">
+    <title lang="en">And Mrs</title>
+    <date>2024</date>
+    <desc lang="en">And Mrs (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129040500 +0200" stop="20261129052500 +0200" channel="CanalPlusFilm.pl">
+    <title lang="en">To sie nie dzieje</title>
+    <date>2025</date>
+    <desc lang="en">To sie nie dzieje (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129052500 +0200" stop="20261129070000 +0200" channel="CanalPlusFilm.pl">
+    <title lang="en">Zapiski smiertelnika</title>
+    <date>2025</date>
+    <desc lang="en">Zapiski smiertelnika (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129070000 +0200" stop="20261129071500 +0200" channel="CanalPlusFilm.pl">
+    <title lang="en">Łapu-Capu</title>
+    <desc lang="en">Łapu-Capu | tvprofil</desc>
+  </programme>
+  <programme start="20261129071500 +0200" stop="20261129092500 +0200" channel="CanalPlusFilm.pl">
+    <title lang="en">Chopin, Chopin!</title>
+    <date>2025</date>
+    <desc lang="en">Chopin, Chopin! (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129092500 +0200" stop="20261129110000 +0200" channel="CanalPlusFilm.pl">
+    <title lang="en">Piece by Piece</title>
+    <date>2024</date>
+    <desc lang="en">Piece by Piece (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129110000 +0200" stop="20261129111500 +0200" channel="CanalPlusFilm.pl">
+    <title lang="en">Łapu-Capu</title>
+    <desc lang="en">Łapu-Capu | tvprofil</desc>
+  </programme>
+  <programme start="20261129111500 +0200" stop="20261129125500 +0200" channel="CanalPlusFilm.pl">
+    <title lang="en">Liza: A Truly Terrific Absolutely True Story</title>
+    <date>2024</date>
+    <desc lang="en">Liza: A Truly Terrific Absolutely True Story (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129125500 +0200" stop="20261129142000 +0200" channel="CanalPlusFilm.pl">
+    <title lang="en">Fuks</title>
+    <date>1999</date>
+    <desc lang="en">Fuks (1999) | tvprofil</desc>
+  </programme>
+  <programme start="20261129142000 +0200" stop="20261129154500 +0200" channel="CanalPlusFilm.pl">
+    <title lang="en">Arco</title>
+    <date>2025</date>
+    <desc lang="en">Arco (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129154500 +0200" stop="20261129173500 +0200" channel="CanalPlusFilm.pl">
+    <title lang="en">The Three Musketeers</title>
+    <date>2011</date>
+    <desc lang="en">The Three Musketeers (2011) | tvprofil</desc>
+  </programme>
+  <programme start="20261129173500 +0200" stop="20261129191500 +0200" channel="CanalPlusFilm.pl">
+    <title lang="en">Brat</title>
+    <date>2025</date>
+    <desc lang="en">Brat (2025) | tvprofil</desc>
+  </programme>
+  <programme start="20261129191500 +0200" stop="20261129204500 +0200" channel="CanalPlusFilm.pl">
+    <title lang="en">Peacock</title>
+    <date>2010</date>
+    <desc lang="en">Peacock (2010) | tvprofil</desc>
+  </programme>
+  <programme start="20261129204500 +0200" stop="20261129210000 +0200" channel="CanalPlusFilm.pl">
+    <title lang="en">Łapu-Capu</title>
+    <desc lang="en">Łapu-Capu | tvprofil</desc>
+  </programme>
+  <programme start="20261129210000 +0200" stop="20261129224000 +0200" channel="CanalPlusFilm.pl">
+    <title lang="en">Brothers Under Fire</title>
+    <date>2026</date>
+    <desc lang="en">Brothers Under Fire (2026) | tvprofil</desc>
+  </programme>
+  <programme start="20261129224000 +0200" stop="20261130004000 +0200" channel="CanalPlusFilm.pl">
+    <title lang="en">The Killer</title>
+    <date>2024</date>
+    <desc lang="en">The Killer (2024) | tvprofil</desc>
+  </programme>
+  <programme start="20261129010000 +0200" stop="20261129015500 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Brygada, odc. 1</title>
+    <desc lang="en">Brygada, odc. 1 | tvprofil</desc>
+  </programme>
+  <programme start="20261129015500 +0200" stop="20261129025500 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Brygada, odc. 2</title>
+    <desc lang="en">Brygada, odc. 2 | tvprofil</desc>
+  </programme>
+  <programme start="20261129025500 +0200" stop="20261129033000 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Algorytm miłości 1, odc. 1</title>
+    <desc lang="en">Algorytm miłości 1, odc. 1 | tvprofil</desc>
+  </programme>
+  <programme start="20261129033000 +0200" stop="20261129040500 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Algorytm miłości 1, odc. 2</title>
+    <desc lang="en">Algorytm miłości 1, odc. 2 | tvprofil</desc>
+  </programme>
+  <programme start="20261129040500 +0200" stop="20261129044000 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Algorytm miłości 1, odc. 3</title>
+    <desc lang="en">Algorytm miłości 1, odc. 3 | tvprofil</desc>
+  </programme>
+  <programme start="20261129044000 +0200" stop="20261129051500 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Algorytm miłości 1, odc. 4</title>
+    <desc lang="en">Algorytm miłości 1, odc. 4 | tvprofil</desc>
+  </programme>
+  <programme start="20261129051500 +0200" stop="20261129054500 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Algorytm miłości 1, odc. 5</title>
+    <desc lang="en">Algorytm miłości 1, odc. 5 | tvprofil</desc>
+  </programme>
+  <programme start="20261129054500 +0200" stop="20261129060500 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Mały Grand Hotel, odc. 7, Uciekający pan młody</title>
+    <desc lang="en">Mały Grand Hotel, odc. 7, Uciekający pan młody | tvprofil</desc>
+  </programme>
+  <programme start="20261129060500 +0200" stop="20261129105000 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Miasta rytm, odc. 8, Elbląg</title>
+    <desc lang="en">Miasta rytm, odc. 8, Elbląg | tvprofil</desc>
+  </programme>
+  <programme start="20261129105000 +0200" stop="20261129112000 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Naruto 7, odc. 21, pogrzebana prawda</title>
+    <desc lang="en">Naruto 7, odc. 21, pogrzebana prawda | tvprofil</desc>
+  </programme>
+  <programme start="20261129112000 +0200" stop="20261129115000 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Naruto 7, odc. 22, Czas, jaki pozostał</title>
+    <desc lang="en">Naruto 7, odc. 22, Czas, jaki pozostał | tvprofil</desc>
+  </programme>
+  <programme start="20261129115000 +0200" stop="20261129122000 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Naruto 7, odc. 23, Blask gwiazdy</title>
+    <desc lang="en">Naruto 7, odc. 23, Blask gwiazdy | tvprofil</desc>
+  </programme>
+  <programme start="20261129122000 +0200" stop="20261129132000 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Dzika fauna śródziemnomorska</title>
+    <desc lang="en">Dzika fauna śródziemnomorska | tvprofil</desc>
+  </programme>
+  <programme start="20261129132000 +0200" stop="20261129134500 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Łapu Capu</title>
+    <desc lang="en">Łapu Capu | tvprofil</desc>
+  </programme>
+  <programme start="20261129134500 +0200" stop="20261129142000 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">The Office PL 3, odc. 4, Ono</title>
+    <desc lang="en">The Office PL 3, odc. 4, Ono | tvprofil</desc>
+  </programme>
+  <programme start="20261129142000 +0200" stop="20261129145500 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">The Office PL 3, odc. 5, Wywiad</title>
+    <desc lang="en">The Office PL 3, odc. 5, Wywiad | tvprofil</desc>
+  </programme>
+  <programme start="20261129145500 +0200" stop="20261129153000 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">The Office PL 3, odc. 6, Widzenie</title>
+    <desc lang="en">The Office PL 3, odc. 6, Widzenie | tvprofil</desc>
+  </programme>
+  <programme start="20261129153000 +0200" stop="20261129160000 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Naruto 7, odc. 24, Długi dzień Kiby</title>
+    <desc lang="en">Naruto 7, odc. 24, Długi dzień Kiby | tvprofil</desc>
+  </programme>
+  <programme start="20261129160000 +0200" stop="20261129163000 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Naruto 7, odc. 25, Onbaa</title>
+    <desc lang="en">Naruto 7, odc. 25, Onbaa | tvprofil</desc>
+  </programme>
+  <programme start="20261129163000 +0200" stop="20261129170000 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Naruto 7, odc. 26, Śmiejący się Shino</title>
+    <desc lang="en">Naruto 7, odc. 26, Śmiejący się Shino | tvprofil</desc>
+  </programme>
+  <programme start="20261129170000 +0200" stop="20261129173000 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Polska z góry. Zamki, dworki, pałace, odc. 1, Mazowieckie</title>
+    <desc lang="en">Polska z góry. Zamki, dworki, pałace, odc. 1, Mazowieckie | tvprofil</desc>
+  </programme>
+  <programme start="20261129173000 +0200" stop="20261129175500 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Polska z góry. Zamki, dworki, pałace, odc. 2, Świętokrzyskie</title>
+    <desc lang="en">Polska z góry. Zamki, dworki, pałace, odc. 2, Świętokrzyskie | tvprofil</desc>
+  </programme>
+  <programme start="20261129175500 +0200" stop="20261129182500 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Polska z góry. Zamki, dworki, pałace, odc. 3, Warownie pogranicza</title>
+    <desc lang="en">Polska z góry. Zamki, dworki, pałace, odc. 3, Warownie pogranicza | tvprofil</desc>
+  </programme>
+  <programme start="20261129182500 +0200" stop="20261129183000 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Łapu Capu</title>
+    <desc lang="en">Łapu Capu | tvprofil</desc>
+  </programme>
+  <programme start="20261129183000 +0200" stop="20261129194500 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">True Beauty, odc. 6</title>
+    <desc lang="en">True Beauty, odc. 6 | tvprofil</desc>
+  </programme>
+  <programme start="20261129194500 +0200" stop="20261129205000 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Lovely Runner, odc. 6</title>
+    <desc lang="en">Lovely Runner, odc. 6 | tvprofil</desc>
+  </programme>
+  <programme start="20261129205000 +0200" stop="20261129210000 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Łapu Capu</title>
+    <desc lang="en">Łapu Capu | tvprofil</desc>
+  </programme>
+  <programme start="20261129210000 +0200" stop="20261129214500 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">S.W.A.T. 3, odc. 2</title>
+    <desc lang="en">S.W.A.T. 3, odc. 2 | tvprofil</desc>
+  </programme>
+  <programme start="20261129214500 +0200" stop="20261129223000 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">S.W.A.T. 3, odc. 3</title>
+    <desc lang="en">S.W.A.T. 3, odc. 3 | tvprofil</desc>
+  </programme>
+  <programme start="20261129223000 +0200" stop="20261129234500 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Król, odc. 1</title>
+    <desc lang="en">Król, odc. 1 | tvprofil</desc>
+  </programme>
+  <programme start="20261129234500 +0200" stop="20261130014500 +0200" channel="CanalPlusSeriale.pl">
+    <title lang="en">Król, odc. 2</title>
+    <desc lang="en">Król, odc. 2 | tvprofil</desc>
+  </programme>
+  <programme start="20261129005500 +0200" stop="20261129012000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Na straży 1, odc. 4</title>
+    <desc lang="en">Na straży 1, odc. 4 | tvprofil</desc>
+  </programme>
+  <programme start="20261129012000 +0200" stop="20261129020000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Hit the Mic - Zostań komentatorem!, Inne</title>
+    <desc lang="en">Hit the Mic - Zostań komentatorem!, Inne | tvprofil</desc>
+  </programme>
+  <programme start="20261129020000 +0200" stop="20261129030000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">W trasie z Normanem Reedusem</title>
+    <desc lang="en">W trasie z Normanem Reedusem | tvprofil</desc>
+  </programme>
+  <programme start="20261129030000 +0200" stop="20261129034000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Anglia z góry. Stadiony 1, odc. 6</title>
+    <desc lang="en">Anglia z góry. Stadiony 1, odc. 6 | tvprofil</desc>
+  </programme>
+  <programme start="20261129034000 +0200" stop="20261129044500 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Polowanie na Hitlera 1, odc. 2, Spisek wrześniowy</title>
+    <desc lang="en">Polowanie na Hitlera 1, odc. 2, Spisek wrześniowy | tvprofil</desc>
+  </programme>
+  <programme start="20261129044500 +0200" stop="20261129052000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">NBA: Jeremy 1, odc. 3</title>
+    <desc lang="en">NBA: Jeremy 1, odc. 3 | tvprofil</desc>
+  </programme>
+  <programme start="20261129052000 +0200" stop="20261129060000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">NBA: Jeremy 1, odc. 4</title>
+    <desc lang="en">NBA: Jeremy 1, odc. 4 | tvprofil</desc>
+  </programme>
+  <programme start="20261129060000 +0200" stop="20261129070000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Miasta rytm 2, odc. 16, Świnoujście</title>
+    <desc lang="en">Miasta rytm 2, odc. 16, Świnoujście | tvprofil</desc>
+  </programme>
+  <programme start="20261129070000 +0200" stop="20261129080000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Na pierwszym planie 2, odc. 4, Magda Wszołek</title>
+    <desc lang="en">Na pierwszym planie 2, odc. 4, Magda Wszołek | tvprofil</desc>
+  </programme>
+  <programme start="20261129080000 +0200" stop="20261129090000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Supersamoloty bojowe</title>
+    <desc lang="en">Supersamoloty bojowe | tvprofil</desc>
+  </programme>
+  <programme start="20261129090000 +0200" stop="20261129100000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">II wojna światowa w kolorze: największe bitwy 1, odc. 1</title>
+    <desc lang="en">II wojna światowa w kolorze: największe bitwy 1, odc. 1 | tvprofil</desc>
+  </programme>
+  <programme start="20261129100000 +0200" stop="20261129110000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Porzucona Ameryka 3, odc. 2</title>
+    <desc lang="en">Porzucona Ameryka 3, odc. 2 | tvprofil</desc>
+  </programme>
+  <programme start="20261129110000 +0200" stop="20261129120000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Najbardziej ekstremalne miejsca na świecie 2, odc. 2, Przyroda</title>
+    <desc lang="en">Najbardziej ekstremalne miejsca na świecie 2, odc. 2, Przyroda | tvprofil</desc>
+  </programme>
+  <programme start="20261129120000 +0200" stop="20261129131000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Neymar: brazylijski numer jeden, sportowy</title>
+    <desc lang="en">Neymar: brazylijski numer jeden, sportowy | tvprofil</desc>
+  </programme>
+  <programme start="20261129131000 +0200" stop="20261129154500 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Górnik Zabrze - Wisła Płock, 16. kolejka Ekstraklasy</title>
+    <desc lang="en">Górnik Zabrze - Wisła Płock, 16. kolejka Ekstraklasy | tvprofil</desc>
+  </programme>
+  <programme start="20261129154500 +0200" stop="20261129164500 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Futbolowa gorączka. Bitwa o Premier League</title>
+    <desc lang="en">Futbolowa gorączka. Bitwa o Premier League | tvprofil</desc>
+  </programme>
+  <programme start="20261129164500 +0200" stop="20261129171500 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Na krawędzi możliwości 1, odc. 9</title>
+    <desc lang="en">Na krawędzi możliwości 1, odc. 9 | tvprofil</desc>
+  </programme>
+  <programme start="20261129171500 +0200" stop="20261129180000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Na krawędzi możliwości 1, odc. 10</title>
+    <desc lang="en">Na krawędzi możliwości 1, odc. 10 | tvprofil</desc>
+  </programme>
+  <programme start="20261129180000 +0200" stop="20261129190000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Koleją przez świat 6, odc. 4</title>
+    <desc lang="en">Koleją przez świat 6, odc. 4 | tvprofil</desc>
+  </programme>
+  <programme start="20261129190000 +0200" stop="20261129193000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Na straży 1, odc. 3</title>
+    <desc lang="en">Na straży 1, odc. 3 | tvprofil</desc>
+  </programme>
+  <programme start="20261129193000 +0200" stop="20261129200000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Na straży 1, odc. 4</title>
+    <desc lang="en">Na straży 1, odc. 4 | tvprofil</desc>
+  </programme>
+  <programme start="20261129200000 +0200" stop="20261129210000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Najbardziej ekstremalne miejsca na świecie 2, odc. 3, Życie na krawędzi</title>
+    <desc lang="en">Najbardziej ekstremalne miejsca na świecie 2, odc. 3, Życie na krawędzi | tvprofil</desc>
+  </programme>
+  <programme start="20261129210000 +0200" stop="20261129221000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Dzika Montana 1, odc. 4</title>
+    <desc lang="en">Dzika Montana 1, odc. 4 | tvprofil</desc>
+  </programme>
+  <programme start="20261129221000 +0200" stop="20261129230000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Kolacja z Gavinem Rossdale’em 1, odc. 2</title>
+    <desc lang="en">Kolacja z Gavinem Rossdale’em 1, odc. 2 | tvprofil</desc>
+  </programme>
+  <programme start="20261129230000 +0200" stop="20261130010000 +0200" channel="CanalPlus360.pl">
+    <title lang="en">Kiler</title>
+    <date>1997</date>
+    <desc lang="en">Kiler (1997) | tvprofil</desc>
+  </programme>
+  <programme start="20261129001000 +0200" stop="20261129011000 +0200" channel="AleKino.pl">
+    <title lang="en">Crá. Torfowiska 1, odc. 4</title>
+    <desc lang="en">Crá. Torfowiska 1, odc. 4 | tvprofil</desc>
+  </programme>
+  <programme start="20261129011000 +0200" stop="20261129021000 +0200" channel="AleKino.pl">
+    <title lang="en">Crá. Torfowiska 1, odc. 5</title>
+    <desc lang="en">Crá. Torfowiska 1, odc. 5 | tvprofil</desc>
+  </programme>
+  <programme start="20261129021000 +0200" stop="20261129031500 +0200" channel="AleKino.pl">
+    <title lang="en">Crá. Torfowiska 1, odc. 6</title>
+    <desc lang="en">Crá. Torfowiska 1, odc. 6 | tvprofil</desc>
+  </programme>
+  <programme start="20261129031500 +0200" stop="20261129044000 +0200" channel="AleKino.pl">
+    <title lang="en">Król 1, odc. 5</title>
+    <desc lang="en">Król 1, odc. 5 | tvprofil</desc>
+  </programme>
+  <programme start="20261129044000 +0200" stop="20261129061000 +0200" channel="AleKino.pl">
+    <title lang="en">Żurek</title>
+    <date>2003</date>
+    <desc lang="en">Żurek (2003) | tvprofil</desc>
+  </programme>
+  <programme start="20261129061000 +0200" stop="20261129070000 +0200" channel="AleKino.pl">
+    <title lang="en">Belfer 3, odc. 5</title>
+    <desc lang="en">Belfer 3, odc. 5 | tvprofil</desc>
+  </programme>
+  <programme start="20261129070000 +0200" stop="20261129073000 +0200" channel="AleKino.pl">
+    <title lang="en">Przerwa w nadawaniu, Program publicystyczny</title>
+    <desc lang="en">Przerwa w nadawaniu, Program publicystyczny | tvprofil</desc>
+  </programme>
+  <programme start="20261129073000 +0200" stop="20261129080000 +0200" channel="AleKino.pl">
+    <title lang="en">Polska z góry</title>
+    <desc lang="en">Polska z góry | tvprofil</desc>
+  </programme>
+  <programme start="20261129080000 +0200" stop="20261129082500 +0200" channel="AleKino.pl">
+    <title lang="en">Czarna woda</title>
+    <date>2023</date>
+    <desc lang="en">Czarna woda (2023) | tvprofil</desc>
+  </programme>
+  <programme start="20261129082500 +0200" stop="20261129092500 +0200" channel="AleKino.pl">
+    <title lang="en">Grantchester 11, odc. 7</title>
+    <desc lang="en">Grantchester 11, odc. 7 | tvprofil</desc>
+  </programme>
+  <programme start="20261129092500 +0200" stop="20261129103000 +0200" channel="AleKino.pl">
+    <title lang="en">Grantchester 11, odc. 8</title>
+    <desc lang="en">Grantchester 11, odc. 8 | tvprofil</desc>
+  </programme>
+  <programme start="20261129103000 +0200" stop="20261129122000 +0200" channel="AleKino.pl">
+    <title lang="en">Storm</title>
+    <date>2022</date>
+    <desc lang="en">Storm (2022) | tvprofil</desc>
+  </programme>
+  <programme start="20261129122000 +0200" stop="20261129125000 +0200" channel="AleKino.pl">
+    <title lang="en">Sprawa nierozwiązana 1, odc. 6</title>
+    <desc lang="en">Sprawa nierozwiązana 1, odc. 6 | tvprofil</desc>
+  </programme>
+  <programme start="20261129125000 +0200" stop="20261129132000 +0200" channel="AleKino.pl">
+    <title lang="en">Sprawa nierozwiązana 1, odc. 7</title>
+    <desc lang="en">Sprawa nierozwiązana 1, odc. 7 | tvprofil</desc>
+  </programme>
+  <programme start="20261129132000 +0200" stop="20261129135000 +0200" channel="AleKino.pl">
+    <title lang="en">Sprawa nierozwiązana 1, odc. 8</title>
+    <desc lang="en">Sprawa nierozwiązana 1, odc. 8 | tvprofil</desc>
+  </programme>
+  <programme start="20261129135000 +0200" stop="20261129142000 +0200" channel="AleKino.pl">
+    <title lang="en">Sprawa nierozwiązana 1, odc. 9</title>
+    <desc lang="en">Sprawa nierozwiązana 1, odc. 9 | tvprofil</desc>
+  </programme>
+  <programme start="20261129142000 +0200" stop="20261129145000 +0200" channel="AleKino.pl">
+    <title lang="en">Sprawa nierozwiązana 1, odc. 10</title>
+    <desc lang="en">Sprawa nierozwiązana 1, odc. 10 | tvprofil</desc>
+  </programme>
+  <programme start="20261129145000 +0200" stop="20261129163000 +0200" channel="AleKino.pl">
+    <title lang="en">Pies przed sądem</title>
+    <desc lang="en">Pies przed sądem | tvprofil</desc>
+  </programme>
+  <programme start="20261129163000 +0200" stop="20261129184000 +0200" channel="AleKino.pl">
+    <title lang="en">Pęknięte lustro, Kryminał</title>
+    <desc lang="en">Pęknięte lustro, Kryminał | tvprofil</desc>
+  </programme>
+  <programme start="20261129184000 +0200" stop="20261129211000 +0200" channel="AleKino.pl">
+    <title lang="en">P.S. I Love You</title>
+    <date>2007</date>
+    <desc lang="en">P.S. I Love You (2007) | tvprofil</desc>
+  </programme>
+  <programme start="20261129211000 +0200" stop="20261129221000 +0200" channel="AleKino.pl">
+    <title lang="en">Crá. Torfowiska 1, odc. 1</title>
+    <desc lang="en">Crá. Torfowiska 1, odc. 1 | tvprofil</desc>
+  </programme>
+  <programme start="20261129221000 +0200" stop="20261129231000 +0200" channel="AleKino.pl">
+    <title lang="en">Crá. Torfowiska 1, odc. 2</title>
+    <desc lang="en">Crá. Torfowiska 1, odc. 2 | tvprofil</desc>
+  </programme>
+  <programme start="20261129231000 +0200" stop="20261130011000 +0200" channel="AleKino.pl">
+    <title lang="en">Crá. Torfowiska 1, odc. 3</title>
+    <desc lang="en">Crá. Torfowiska 1, odc. 3 | tvprofil</desc>
+  </programme>
+  <channel id="Film.Hits.HD.al">
+    <display-name>Film Hits HD</display-name>
+  </channel>
+  <channel id="Film.Aksion.al">
+    <display-name>Film Aksion</display-name>
+  </channel>
+  <channel id="Film.Komedi.al">
+    <display-name>Film Komedi</display-name>
+  </channel>
+  <channel id="Film.Autor.al">
+    <display-name>Film Autor</display-name>
+  </channel>
+  <channel id="Gold.HD.al">
+    <display-name>Gold HD</display-name>
+  </channel>
+  <channel id="Max.HD.al">
+    <display-name>Max HD</display-name>
+  </channel>
+  <channel id="Family.HD.al">
+    <display-name>Family HD</display-name>
+  </channel>
+  <channel id="Film.Thriller.al">
+    <display-name>Film Thriller</display-name>
+  </channel>
+  <channel id="Film.Drame.al">
+    <display-name>Film Drame</display-name>
+  </channel>
+  <programme start="20261129213500 +0000" stop="20261129231400 +0000" channel="Film.Hits.HD.al">
+    <title lang="en">No Hard Feelings</title>
+    <title lang="sq">E dashura me qira</title>
+    <date>2023</date>
+    <desc lang="en">E dashura me qira -&gt; No Hard Feelings 6.7/10 | ipko</desc>
+  </programme>
+  <programme start="20261129231400 +0000" stop="20261130005500 +0000" channel="Film.Hits.HD.al">
+    <title lang="en">Fuqia e Qindarkave</title>
+    <desc lang="en">Fuqia e Qindarkave -&gt; Fuqia e Qindarkave | ipko</desc>
+  </programme>
+  <programme start="20261130005500 +0000" stop="20261130023000 +0000" channel="Film.Hits.HD.al">
+    <title lang="en">Dominik</title>
+    <desc lang="en">Dominik -&gt; Dominik | ipko</desc>
+  </programme>
+  <programme start="20261130023000 +0000" stop="20261130044000 +0000" channel="Film.Hits.HD.al">
+    <title lang="en">Reptile</title>
+    <title lang="sq">Zvarranikë</title>
+    <date>2023</date>
+    <desc lang="en">Zvarranikë -&gt; Reptile 6.7/10 | ipko</desc>
+  </programme>
+  <programme start="20261130044000 +0000" stop="20261130062000 +0000" channel="Film.Hits.HD.al">
+    <title lang="en">Mirë se erdhët President 2</title>
+    <desc lang="en">Mirë se erdhët President 2 -&gt; Mirë se erdhët President 2 | ipko</desc>
+  </programme>
+  <programme start="20261130062000 +0000" stop="20261130080500 +0000" channel="Film.Hits.HD.al">
+    <title lang="en">Roni: Një mik i paprogramuar</title>
+    <desc lang="en">Roni: Një mik i paprogramuar -&gt; Roni: Një mik i paprogramuar | ipko</desc>
+  </programme>
+  <programme start="20261130080500 +0000" stop="20261130094500 +0000" channel="Film.Hits.HD.al">
+    <title lang="en">Njeriu i ligjit</title>
+    <desc lang="en">Njeriu i ligjit -&gt; Njeriu i ligjit | ipko</desc>
+  </programme>
+  <programme start="20261130094500 +0000" stop="20261130115500 +0000" channel="Film.Hits.HD.al">
+    <title lang="en">AKA</title>
+    <desc lang="en">AKA -&gt; AKA | ipko</desc>
+  </programme>
+  <programme start="20261130115500 +0000" stop="20261130133000 +0000" channel="Film.Hits.HD.al">
+    <title lang="en">Code 8 Part II</title>
+    <title lang="sq">Kodi 8: Pjesa</title>
+    <date>2024</date>
+    <desc lang="en">Kodi 8: Pjesa -&gt; Code 8 Part II 6.4/10 | ipko</desc>
+  </programme>
+  <programme start="20261130133000 +0000" stop="20261130164000 +0000" channel="Film.Hits.HD.al">
+    <title lang="en">Avatar: Zjarr e Hi</title>
+    <desc lang="en">Avatar: Zjarr e Hi -&gt; Avatar: Zjarr e Hi | ipko</desc>
+  </programme>
+  <programme start="20261130164000 +0000" stop="20261130182500 +0000" channel="Film.Hits.HD.al">
+    <title lang="en">Eenie Meanie</title>
+    <title lang="sq">Me Shpejtësinë e Erës</title>
+    <date>2025</date>
+    <desc lang="en">Me Shpejtësinë e Erës -&gt; Eenie Meanie 6.3/10 | ipko</desc>
+  </programme>
+  <programme start="20261130182500 +0000" stop="20261130200000 +0000" channel="Film.Hits.HD.al">
+    <title lang="en">Fast Charlie</title>
+    <title lang="sq">Çarli i shpejtë</title>
+    <date>2023</date>
+    <desc lang="en">Çarli i shpejtë -&gt; Fast Charlie 6.3/10 | ipko</desc>
+  </programme>
+  <programme start="20261130200000 +0000" stop="20261130220000 +0000" channel="Film.Hits.HD.al">
+    <title lang="en">Shpëtimi i pengut 2</title>
+    <desc lang="en">Shpëtimi i pengut 2 -&gt; Shpëtimi i pengut 2 | ipko</desc>
+  </programme>
+  <programme start="20261130220000 +0000" stop="20261130235500 +0000" channel="Film.Hits.HD.al">
+    <title lang="en">Faji ynë</title>
+    <desc lang="en">Faji ynë -&gt; Faji ynë | ipko</desc>
+  </programme>
+  <programme start="20261129225000 +0000" stop="20261130002000 +0000" channel="Film.Aksion.al">
+    <title lang="en">6 ditë</title>
+    <desc lang="en">6 ditë -&gt; 6 ditë | ipko</desc>
+  </programme>
+  <programme start="20261130002000 +0000" stop="20261130015500 +0000" channel="Film.Aksion.al">
+    <title lang="en">Policë të korruptuar</title>
+    <desc lang="en">Policë të korruptuar -&gt; Policë të korruptuar | ipko</desc>
+  </programme>
+  <programme start="20261130015500 +0000" stop="20261130033600 +0000" channel="Film.Aksion.al">
+    <title lang="en">The Big Theft</title>
+    <title lang="sq">Vjedhja e madhe</title>
+    <desc lang="en">Vjedhja e madhe -&gt; The Big Theft | ipko</desc>
+  </programme>
+  <programme start="20261130033600 +0000" stop="20261130042500 +0000" channel="Film.Aksion.al">
+    <title lang="en">Fajkoi dhe Ushtari i dimrit</title>
+    <desc lang="en">Fajkoi dhe Ushtari i dimrit -&gt; Fajkoi dhe Ushtari i dimrit | ipko</desc>
+  </programme>
+  <programme start="20261130042500 +0000" stop="20261130055500 +0000" channel="Film.Aksion.al">
+    <title lang="en">Gladiatorët e kohës</title>
+    <desc lang="en">Gladiatorët e kohës -&gt; Gladiatorët e kohës | ipko</desc>
+  </programme>
+  <programme start="20261130055500 +0000" stop="20261130072500 +0000" channel="Film.Aksion.al">
+    <title lang="en">Të dënuar 2</title>
+    <desc lang="en">Të dënuar 2 -&gt; Të dënuar 2 | ipko</desc>
+  </programme>
+  <programme start="20261130072500 +0000" stop="20261130090100 +0000" channel="Film.Aksion.al">
+    <title lang="en">Plumbi i humbur</title>
+    <desc lang="en">Plumbi i humbur -&gt; Plumbi i humbur | ipko</desc>
+  </programme>
+  <programme start="20261130090100 +0000" stop="20261130103500 +0000" channel="Film.Aksion.al">
+    <title lang="en">Aksel</title>
+    <desc lang="en">Aksel -&gt; Aksel | ipko</desc>
+  </programme>
+  <programme start="20261130103500 +0000" stop="20261130120900 +0000" channel="Film.Aksion.al">
+    <title lang="en">Bloodsport Sport gjaku</title>
+    <desc lang="en">Bloodsport Sport gjaku -&gt; Bloodsport Sport gjaku | ipko</desc>
+  </programme>
+  <programme start="20261130120900 +0000" stop="20261130134600 +0000" channel="Film.Aksion.al">
+    <title lang="en">Roja e presidentit</title>
+    <desc lang="en">Roja e presidentit -&gt; Roja e presidentit | ipko</desc>
+  </programme>
+  <programme start="20261130134600 +0000" stop="20261130151900 +0000" channel="Film.Aksion.al">
+    <title lang="en">Maks Still</title>
+    <desc lang="en">Maks Still -&gt; Maks Still | ipko</desc>
+  </programme>
+  <programme start="20261130151900 +0000" stop="20261130170100 +0000" channel="Film.Aksion.al">
+    <title lang="en">Skuadra e Hetimeve Kriminale</title>
+    <desc lang="en">Skuadra e Hetimeve Kriminale -&gt; Skuadra e Hetimeve Kriminale | ipko</desc>
+  </programme>
+  <programme start="20261130170100 +0000" stop="20261130183100 +0000" channel="Film.Aksion.al">
+    <title lang="en">Gjarpri</title>
+    <desc lang="en">Gjarpri -&gt; Gjarpri | ipko</desc>
+  </programme>
+  <programme start="20261130183100 +0000" stop="20261130200000 +0000" channel="Film.Aksion.al">
+    <title lang="en">Legjenda Varri i Dragoit</title>
+    <desc lang="en">Legjenda Varri i Dragoit -&gt; Legjenda Varri i Dragoit | ipko</desc>
+  </programme>
+  <programme start="20261130200000 +0000" stop="20261130220000 +0000" channel="Film.Aksion.al">
+    <title lang="en">Njeriu merimangë</title>
+    <desc lang="en">Njeriu merimangë -&gt; Njeriu merimangë | ipko</desc>
+  </programme>
+  <programme start="20261130220000 +0000" stop="20261130234000 +0000" channel="Film.Aksion.al">
+    <title lang="en">Sniper: The Last Stand</title>
+    <title lang="sq">Snajper: Qëndresa e fundit</title>
+    <date>2025</date>
+    <desc lang="en">Snajper: Qëndresa e fundit -&gt; Sniper: The Last Stand 6.7/10 | ipko</desc>
+  </programme>
+  <programme start="20261129220900 +0000" stop="20261129235000 +0000" channel="Film.Komedi.al">
+    <title lang="en">Don't Stop Me Now</title>
+    <title lang="sq">Punonjësja e Ministrisë</title>
+    <date>2019</date>
+    <desc lang="en">Punonjësja e Ministrisë -&gt; Don't Stop Me Now 6.3/10 | ipko</desc>
+  </programme>
+  <programme start="20261129235000 +0000" stop="20261130011400 +0000" channel="Film.Komedi.al">
+    <title lang="en">Të vras Haselhofin</title>
+    <desc lang="en">Të vras Haselhofin -&gt; Të vras Haselhofin | ipko</desc>
+  </programme>
+  <programme start="20261130011400 +0000" stop="20261130025000 +0000" channel="Film.Komedi.al">
+    <title lang="en">Zgjedhja e duhur</title>
+    <desc lang="en">Zgjedhja e duhur -&gt; Zgjedhja e duhur | ipko</desc>
+  </programme>
+  <programme start="20261130025000 +0000" stop="20261130045500 +0000" channel="Film.Komedi.al">
+    <title lang="en">Boomerang</title>
+    <desc lang="en">Boomerang -&gt; Boomerang | ipko</desc>
+  </programme>
+  <programme start="20261130045500 +0000" stop="20261130070000 +0000" channel="Film.Komedi.al">
+    <title lang="en">Erdhi cirku</title>
+    <desc lang="en">Erdhi cirku -&gt; Erdhi cirku | ipko</desc>
+  </programme>
+  <programme start="20261130070000 +0000" stop="20261130083500 +0000" channel="Film.Komedi.al">
+    <title lang="en">Ngrohësit e stolave 2</title>
+    <desc lang="en">Ngrohësit e stolave 2 -&gt; Ngrohësit e stolave 2 | ipko</desc>
+  </programme>
+  <programme start="20261130083500 +0000" stop="20261130101500 +0000" channel="Film.Komedi.al">
+    <title lang="en">Djemtë e baballarëve</title>
+    <desc lang="en">Djemtë e baballarëve -&gt; Djemtë e baballarëve | ipko</desc>
+  </programme>
+  <programme start="20261130101500 +0000" stop="20261130120000 +0000" channel="Film.Komedi.al">
+    <title lang="en">Riki dhe Flash</title>
+    <desc lang="en">Riki dhe Flash -&gt; Riki dhe Flash | ipko</desc>
+  </programme>
+  <programme start="20261130120000 +0000" stop="20261130135000 +0000" channel="Film.Komedi.al">
+    <title lang="en">Jam e bukur</title>
+    <desc lang="en">Jam e bukur -&gt; Jam e bukur | ipko</desc>
+  </programme>
+  <programme start="20261130135000 +0000" stop="20261130155000 +0000" channel="Film.Komedi.al">
+    <title lang="en">Baywatch: Rojtarët e plazhit</title>
+    <desc lang="en">Baywatch: Rojtarët e plazhit -&gt; Baywatch: Rojtarët e plazhit | ipko</desc>
+  </programme>
+  <programme start="20261130155000 +0000" stop="20261130173500 +0000" channel="Film.Komedi.al">
+    <title lang="en">I pasuri, i varfri dhe maxhordomi</title>
+    <desc lang="en">I pasuri, i varfri dhe maxhordomi -&gt; I pasuri, i varfri dhe maxhordomi | ipko</desc>
+  </programme>
+  <programme start="20261130173500 +0000" stop="20261130191000 +0000" channel="Film.Komedi.al">
+    <title lang="en">Djalë mami</title>
+    <desc lang="en">Djalë mami -&gt; Djalë mami | ipko</desc>
+  </programme>
+  <programme start="20261130191000 +0000" stop="20261130203000 +0000" channel="Film.Komedi.al">
+    <title lang="en">No Signal!</title>
+    <title lang="sq">Nuk ka sinjal</title>
+    <date>2025</date>
+    <desc lang="en">Nuk ka sinjal -&gt; No Signal! 4.4/10 | ipko</desc>
+  </programme>
+  <programme start="20261130203000 +0000" stop="20261130221000 +0000" channel="Film.Komedi.al">
+    <title lang="en">A Bad Moms Christmas</title>
+    <title lang="sq">Mamatë e këqija 2</title>
+    <date>2017</date>
+    <desc lang="en">Mamatë e këqija 2 -&gt; A Bad Moms Christmas 6.3/10 | ipko</desc>
+  </programme>
+  <programme start="20261130221000 +0000" stop="20261130235000 +0000" channel="Film.Komedi.al">
+    <title lang="en">Princi abuzues</title>
+    <desc lang="en">Princi abuzues -&gt; Princi abuzues | ipko</desc>
+  </programme>
+  <programme start="20261129214900 +0000" stop="20261129233900 +0000" channel="Film.Autor.al">
+    <title lang="en">The Nile Hilton Incident</title>
+    <title lang="sq">Vrasje në Kairo</title>
+    <date>2017</date>
+    <desc lang="en">Vrasje në Kairo -&gt; The Nile Hilton Incident 6.6/10 | ipko</desc>
+  </programme>
+  <programme start="20261129233900 +0000" stop="20261130011500 +0000" channel="Film.Autor.al">
+    <title lang="en">Shteti kundër Fritz Bauer</title>
+    <desc lang="en">Shteti kundër Fritz Bauer -&gt; Shteti kundër Fritz Bauer | ipko</desc>
+  </programme>
+  <programme start="20261130011500 +0000" stop="20261130025500 +0000" channel="Film.Autor.al">
+    <title lang="en">Femër fantastike</title>
+    <desc lang="en">Femër fantastike -&gt; Femër fantastike | ipko</desc>
+  </programme>
+  <programme start="20261130025500 +0000" stop="20261130043000 +0000" channel="Film.Autor.al">
+    <title lang="en">Maria plot me hire</title>
+    <desc lang="en">Maria plot me hire -&gt; Maria plot me hire | ipko</desc>
+  </programme>
+  <programme start="20261130043000 +0000" stop="20261130065000 +0000" channel="Film.Autor.al">
+    <title lang="en">Oklahoma!</title>
+    <title lang="sq">Oklahoma</title>
+    <date>1955</date>
+    <desc lang="en">Oklahoma -&gt; Oklahoma! 6.6/10 | ipko</desc>
+  </programme>
+  <programme start="20261130065000 +0000" stop="20261130083500 +0000" channel="Film.Autor.al">
+    <title lang="en">Sjellja</title>
+    <desc lang="en">Sjellja -&gt; Sjellja | ipko</desc>
+  </programme>
+  <programme start="20261130083500 +0000" stop="20261130104000 +0000" channel="Film.Autor.al">
+    <title lang="en">20 mijë lega nën det</title>
+    <desc lang="en">20 mijë lega nën det -&gt; 20 mijë lega nën det | ipko</desc>
+  </programme>
+  <programme start="20261130104000 +0000" stop="20261130124000 +0000" channel="Film.Autor.al">
+    <title lang="en">Lamtumirë, Lenin!</title>
+    <desc lang="en">Lamtumirë, Lenin! -&gt; Lamtumirë, Lenin! | ipko</desc>
+  </programme>
+  <programme start="20261130124000 +0000" stop="20261130144000 +0000" channel="Film.Autor.al">
+    <title lang="en">Vajza e humbur</title>
+    <desc lang="en">Vajza e humbur -&gt; Vajza e humbur | ipko</desc>
+  </programme>
+  <programme start="20261130144000 +0000" stop="20261130163500 +0000" channel="Film.Autor.al">
+    <title lang="en">Kapërcimi</title>
+    <desc lang="en">Kapërcimi -&gt; Kapërcimi | ipko</desc>
+  </programme>
+  <programme start="20261130163500 +0000" stop="20261130182000 +0000" channel="Film.Autor.al">
+    <title lang="en">Narvik: Disfata e parë e Hitlerit</title>
+    <desc lang="en">Narvik: Disfata e parë e Hitlerit -&gt; Narvik: Disfata e parë e Hitlerit | ipko</desc>
+  </programme>
+  <programme start="20261130182000 +0000" stop="20261130200000 +0000" channel="Film.Autor.al">
+    <title lang="en">Imazhi që mbetet</title>
+    <desc lang="en">Imazhi që mbetet -&gt; Imazhi që mbetet | ipko</desc>
+  </programme>
+  <programme start="20261130200000 +0000" stop="20261130213500 +0000" channel="Film.Autor.al">
+    <title lang="en">Feniksi</title>
+    <desc lang="en">Feniksi -&gt; Feniksi | ipko</desc>
+  </programme>
+  <programme start="20261130213500 +0000" stop="20261130235500 +0000" channel="Film.Autor.al">
+    <title lang="en">Asgjë e re nga Fronti i Perëndimit</title>
+    <desc lang="en">Asgjë e re nga Fronti i Perëndimit -&gt; Asgjë e re nga Fronti i Perëndimit | ipko</desc>
+  </programme>
+  <programme start="20261129220000 +0000" stop="20261129235900 +0000" channel="Gold.HD.al">
+    <title lang="en">Insidious: Out of the Further</title>
+    <title lang="sq">Nata e Djallit 6: Nga Bota e Përtejme</title>
+    <date>2026</date>
+    <desc lang="en">Nata e Djallit 6: Nga Bota e Përtejme -&gt; Insidious: Out of the Further 7.6/10 | ipko</desc>
+  </programme>
+  <programme start="20261129235900 +0000" stop="20261130015900 +0000" channel="Gold.HD.al">
+    <title lang="en">One Last Shot</title>
+    <title lang="sq">Mundësia e fundit</title>
+    <date>2026</date>
+    <desc lang="en">Mundësia e fundit -&gt; One Last Shot 7.3/10 | ipko</desc>
+  </programme>
+  <programme start="20261130015900 +0000" stop="20261130040000 +0000" channel="Gold.HD.al">
+    <title lang="en">The Love Hypothesis</title>
+    <title lang="sq">Hipoteza e dashurisë</title>
+    <date>2026</date>
+    <desc lang="en">Hipoteza e dashurisë -&gt; The Love Hypothesis 7.9/10 | ipko</desc>
+  </programme>
+  <programme start="20261130040000 +0000" stop="20261130060000 +0000" channel="Gold.HD.al">
+    <title lang="en">PAW Patrol: The Dino Movie</title>
+    <title lang="sq">Patrulla e Putrave: Aventura me Dinosaurët</title>
+    <date>2026</date>
+    <desc lang="en">Patrulla e Putrave: Aventura me Dinosaurët -&gt; PAW Patrol: The Dino Movie 8.2/10 | ipko</desc>
+  </programme>
+  <programme start="20261130060000 +0000" stop="20261130080000 +0000" channel="Gold.HD.al">
+    <title lang="en">Katër Stinët e Dashurisë</title>
+    <desc lang="en">Katër Stinët e Dashurisë -&gt; Katër Stinët e Dashurisë | ipko</desc>
+  </programme>
+  <programme start="20261130080000 +0000" stop="20261130100000 +0000" channel="Gold.HD.al">
+    <title lang="en">Pa frena</title>
+    <desc lang="en">Pa frena -&gt; Pa frena | ipko</desc>
+  </programme>
+  <programme start="20261130100000 +0000" stop="20261130120000 +0000" channel="Gold.HD.al">
+    <title lang="en">Kraken: Përbindëshi i Detit</title>
+    <desc lang="en">Kraken: Përbindëshi i Detit -&gt; Kraken: Përbindëshi i Detit | ipko</desc>
+  </programme>
+  <programme start="20261130120000 +0000" stop="20261130140000 +0000" channel="Gold.HD.al">
+    <title lang="en">Nën Presion</title>
+    <desc lang="en">Nën Presion -&gt; Nën Presion | ipko</desc>
+  </programme>
+  <programme start="20261130140000 +0000" stop="20261130160000 +0000" channel="Gold.HD.al">
+    <title lang="en">Shirley</title>
+    <title lang="sq">Shirli</title>
+    <date>2024</date>
+    <desc lang="en">Shirli -&gt; Shirley 6.6/10 | ipko</desc>
+  </programme>
+  <programme start="20261130160000 +0000" stop="20261130180000 +0000" channel="Gold.HD.al">
+    <title lang="en">Katër Stinët e Dashurisë</title>
+    <desc lang="en">Katër Stinët e Dashurisë -&gt; Katër Stinët e Dashurisë | ipko</desc>
+  </programme>
+  <programme start="20261130180000 +0000" stop="20261130200000 +0000" channel="Gold.HD.al">
+    <title lang="en">Pa frena</title>
+    <desc lang="en">Pa frena -&gt; Pa frena | ipko</desc>
+  </programme>
+  <programme start="20261130200000 +0000" stop="20261130220000 +0000" channel="Gold.HD.al">
+    <title lang="en">Kraken: Përbindëshi i Detit</title>
+    <desc lang="en">Kraken: Përbindëshi i Detit -&gt; Kraken: Përbindëshi i Detit | ipko</desc>
+  </programme>
+  <programme start="20261130220000 +0000" stop="20261201000000 +0000" channel="Gold.HD.al">
+    <title lang="en">Nën Presion</title>
+    <desc lang="en">Nën Presion -&gt; Nën Presion | ipko</desc>
+  </programme>
+  <programme start="20261129230500 +0000" stop="20261130004000 +0000" channel="Max.HD.al">
+    <title lang="en">Trëndafili helmues</title>
+    <desc lang="en">Trëndafili helmues -&gt; Trëndafili helmues | ipko</desc>
+  </programme>
+  <programme start="20261130004000 +0000" stop="20261130024000 +0000" channel="Max.HD.al">
+    <title lang="en">I mbijetuari i vetëm</title>
+    <desc lang="en">I mbijetuari i vetëm -&gt; I mbijetuari i vetëm | ipko</desc>
+  </programme>
+  <programme start="20261130024000 +0000" stop="20261130041000 +0000" channel="Max.HD.al">
+    <title lang="en">Para se të vdes</title>
+    <desc lang="en">Para se të vdes -&gt; Para se të vdes | ipko</desc>
+  </programme>
+  <programme start="20261130041000 +0000" stop="20261130055000 +0000" channel="Max.HD.al">
+    <title lang="en">Shpërthim spontan</title>
+    <desc lang="en">Shpërthim spontan -&gt; Shpërthim spontan | ipko</desc>
+  </programme>
+  <programme start="20261130055000 +0000" stop="20261130074500 +0000" channel="Max.HD.al">
+    <title lang="en">Luftëtarët e stuhisë</title>
+    <desc lang="en">Luftëtarët e stuhisë -&gt; Luftëtarët e stuhisë | ipko</desc>
+  </programme>
+  <programme start="20261130074500 +0000" stop="20261130092500 +0000" channel="Max.HD.al">
+    <title lang="en">The Guilt Trip</title>
+    <title lang="sq">Në udhëtim me mamanë</title>
+    <date>2012</date>
+    <desc lang="en">Në udhëtim me mamanë -&gt; The Guilt Trip 5.7/10 | ipko</desc>
+  </programme>
+  <programme start="20261130092500 +0000" stop="20261130111000 +0000" channel="Max.HD.al">
+    <title lang="en">Sekreti i senatorit Kenedi</title>
+    <desc lang="en">Sekreti i senatorit Kenedi -&gt; Sekreti i senatorit Kenedi | ipko</desc>
+  </programme>
+  <programme start="20261130111000 +0000" stop="20261130132000 +0000" channel="Max.HD.al">
+    <title lang="en">Njerëzit X Gjenerata e parë</title>
+    <desc lang="en">Njerëzit X Gjenerata e parë -&gt; Njerëzit X Gjenerata e parë | ipko</desc>
+  </programme>
+  <programme start="20261130132000 +0000" stop="20261130151500 +0000" channel="Max.HD.al">
+    <title lang="en">Are You Here</title>
+    <title lang="sq">Ti je këtu</title>
+    <date>2013</date>
+    <desc lang="en">Ti je këtu -&gt; Are You Here 5.2/10 | ipko</desc>
+  </programme>
+  <programme start="20261130151500 +0000" stop="20261130165500 +0000" channel="Max.HD.al">
+    <title lang="en">Njeriu ujk</title>
+    <desc lang="en">Njeriu ujk -&gt; Njeriu ujk | ipko</desc>
+  </programme>
+  <programme start="20261130165500 +0000" stop="20261130185500 +0000" channel="Max.HD.al">
+    <title lang="en">Stuhi tropikale</title>
+    <desc lang="en">Stuhi tropikale -&gt; Stuhi tropikale | ipko</desc>
+  </programme>
+  <programme start="20261130185500 +0000" stop="20261130210000 +0000" channel="Max.HD.al">
+    <title lang="en">Anemone</title>
+    <title lang="sq">Anemonja</title>
+    <date>2025</date>
+    <desc lang="en">Anemonja -&gt; Anemone 5.6/10 | ipko</desc>
+  </programme>
+  <programme start="20261130210000 +0000" stop="20261130225500 +0000" channel="Max.HD.al">
+    <title lang="en">Nocturnal Animals</title>
+    <title lang="sq">Kafshë nokturne</title>
+    <date>2016</date>
+    <desc lang="en">Kafshë nokturne -&gt; Nocturnal Animals 7.4/10 | ipko</desc>
+  </programme>
+  <programme start="20261130225500 +0000" stop="20261201005500 +0000" channel="Max.HD.al">
+    <title lang="en">Avokati</title>
+    <desc lang="en">Avokati -&gt; Avokati | ipko</desc>
+  </programme>
+  <programme start="20261129222500 +0000" stop="20261130003000 +0000" channel="Family.HD.al">
+    <title lang="en">Shpejtësi dhe çmenduri 5</title>
+    <desc lang="en">Shpejtësi dhe çmenduri 5 -&gt; Shpejtësi dhe çmenduri 5 | ipko</desc>
+  </programme>
+  <programme start="20261130003000 +0000" stop="20261130021500 +0000" channel="Family.HD.al">
+    <title lang="en">Five Nights at Freddy's</title>
+    <title lang="sq">Pesë netë tek Fredi</title>
+    <date>2023</date>
+    <desc lang="en">Pesë netë tek Fredi -&gt; Five Nights at Freddy's 7.2/10 | ipko</desc>
+  </programme>
+  <programme start="20261130021500 +0000" stop="20261130034500 +0000" channel="Family.HD.al">
+    <title lang="en">Rrjeta e Sharlotës</title>
+    <desc lang="en">Rrjeta e Sharlotës -&gt; Rrjeta e Sharlotës | ipko</desc>
+  </programme>
+  <programme start="20261130034500 +0000" stop="20261130054500 +0000" channel="Family.HD.al">
+    <title lang="en">Si zogjtë në kuti</title>
+    <desc lang="en">Si zogjtë në kuti -&gt; Si zogjtë në kuti | ipko</desc>
+  </programme>
+  <programme start="20261130054500 +0000" stop="20261130072500 +0000" channel="Family.HD.al">
+    <title lang="en">Shpengimi i zemrës</title>
+    <desc lang="en">Shpengimi i zemrës -&gt; Shpengimi i zemrës | ipko</desc>
+  </programme>
+  <programme start="20261130072500 +0000" stop="20261130090000 +0000" channel="Family.HD.al">
+    <title lang="en">Udhëtimi i dinosaurit Arlo</title>
+    <desc lang="en">Udhëtimi i dinosaurit Arlo -&gt; Udhëtimi i dinosaurit Arlo | ipko</desc>
+  </programme>
+  <programme start="20261130090000 +0000" stop="20261130104000 +0000" channel="Family.HD.al">
+    <title lang="en">Mister në qytetin e vogël</title>
+    <desc lang="en">Mister në qytetin e vogël -&gt; Mister në qytetin e vogël | ipko</desc>
+  </programme>
+  <programme start="20261130104000 +0000" stop="20261130122000 +0000" channel="Family.HD.al">
+    <title lang="en">Në kërkim të ishullit imagjinar</title>
+    <desc lang="en">Në kërkim të ishullit imagjinar -&gt; Në kërkim të ishullit imagjinar | ipko</desc>
+  </programme>
+  <programme start="20261130122000 +0000" stop="20261130143000 +0000" channel="Family.HD.al">
+    <title lang="en">Xhurasik park 2</title>
+    <desc lang="en">Xhurasik park 2 -&gt; Xhurasik park 2 | ipko</desc>
+  </programme>
+  <programme start="20261130143000 +0000" stop="20261130162000 +0000" channel="Family.HD.al">
+    <title lang="en">Gracka</title>
+    <desc lang="en">Gracka -&gt; Gracka | ipko</desc>
+  </programme>
+  <programme start="20261130162000 +0000" stop="20261130180000 +0000" channel="Family.HD.al">
+    <title lang="en">The Santa Clause</title>
+    <title lang="sq">Santa Klaus 1</title>
+    <date>1994</date>
+    <desc lang="en">Santa Klaus 1 -&gt; The Santa Clause 6.5/10 | ipko</desc>
+  </programme>
+  <programme start="20261130180000 +0000" stop="20261130200000 +0000" channel="Family.HD.al">
+    <title lang="en">Star Trek 3: Përtej universit</title>
+    <desc lang="en">Star Trek 3: Përtej universit -&gt; Star Trek 3: Përtej universit | ipko</desc>
+  </programme>
+  <programme start="20261130200000 +0000" stop="20261130213500 +0000" channel="Family.HD.al">
+    <title lang="en">Hotel Transilvania</title>
+    <desc lang="en">Hotel Transilvania -&gt; Hotel Transilvania | ipko</desc>
+  </programme>
+  <programme start="20261130213500 +0000" stop="20261130232000 +0000" channel="Family.HD.al">
+    <title lang="en">Krishtlindje në Afrikën e Jugut</title>
+    <desc lang="en">Krishtlindje në Afrikën e Jugut -&gt; Krishtlindje në Afrikën e Jugut | ipko</desc>
+  </programme>
+  <programme start="20261130232000 +0000" stop="20261201005500 +0000" channel="Family.HD.al">
+    <title lang="en">Si të rritesh pavarësisht prindërve</title>
+    <desc lang="en">Si të rritesh pavarësisht prindërve -&gt; Si të rritesh pavarësisht prindërve | ipko</desc>
+  </programme>
+  <programme start="20261129215500 +0000" stop="20261129233500 +0000" channel="Film.Thriller.al">
+    <title lang="en">The Forever Purge</title>
+    <title lang="sq">Shfrenimi i përhershëm</title>
+    <date>2021</date>
+    <desc lang="en">Shfrenimi i përhershëm -&gt; The Forever Purge 6.8/10 | ipko</desc>
+  </programme>
+  <programme start="20261129233500 +0000" stop="20261130012000 +0000" channel="Film.Thriller.al">
+    <title lang="en">Slevin, pakt kriminal</title>
+    <desc lang="en">Slevin, pakt kriminal -&gt; Slevin, pakt kriminal | ipko</desc>
+  </programme>
+  <programme start="20261130012000 +0000" stop="20261130031600 +0000" channel="Film.Thriller.al">
+    <title lang="en">Audicioni</title>
+    <desc lang="en">Audicioni -&gt; Audicioni | ipko</desc>
+  </programme>
+  <programme start="20261130031600 +0000" stop="20261130051000 +0000" channel="Film.Thriller.al">
+    <title lang="en">mother!</title>
+    <title lang="sq">Nënë!</title>
+    <date>2017</date>
+    <desc lang="en">Nënë! -&gt; mother! 6.9/10 | ipko</desc>
+  </programme>
+  <programme start="20261130051000 +0000" stop="20261130071000 +0000" channel="Film.Thriller.al">
+    <title lang="en">The Stanford Prison Experiment</title>
+    <title lang="sq">Eksperimenti i burgut të Standfordit</title>
+    <date>2015</date>
+    <desc lang="en">Eksperimenti i burgut të Standfordit -&gt; The Stanford Prison Experiment 6.8/10 | ipko</desc>
+  </programme>
+  <programme start="20261130071000 +0000" stop="20261130083500 +0000" channel="Film.Thriller.al">
+    <title lang="en">Dhomë e lirë</title>
+    <desc lang="en">Dhomë e lirë -&gt; Dhomë e lirë | ipko</desc>
+  </programme>
+  <programme start="20261130083500 +0000" stop="20261130102500 +0000" channel="Film.Thriller.al">
+    <title lang="en">Tërbimi 2</title>
+    <desc lang="en">Tërbimi 2 -&gt; Tërbimi 2 | ipko</desc>
+  </programme>
+  <programme start="20261130102500 +0000" stop="20261130115500 +0000" channel="Film.Thriller.al">
+    <title lang="en">Fëmijët zombi</title>
+    <desc lang="en">Fëmijët zombi -&gt; Fëmijët zombi | ipko</desc>
+  </programme>
+  <programme start="20261130115500 +0000" stop="20261130132500 +0000" channel="Film.Thriller.al">
+    <title lang="en">Të ndarë nga gjaku</title>
+    <desc lang="en">Të ndarë nga gjaku -&gt; Të ndarë nga gjaku | ipko</desc>
+  </programme>
+  <programme start="20261130132500 +0000" stop="20261130145600 +0000" channel="Film.Thriller.al">
+    <title lang="en">Mekanizmi vrasës</title>
+    <desc lang="en">Mekanizmi vrasës -&gt; Mekanizmi vrasës | ipko</desc>
+  </programme>
+  <programme start="20261130145600 +0000" stop="20261130163100 +0000" channel="Film.Thriller.al">
+    <title lang="en">Në territorin e trafikantëve</title>
+    <desc lang="en">Në territorin e trafikantëve -&gt; Në territorin e trafikantëve | ipko</desc>
+  </programme>
+  <programme start="20261130163100 +0000" stop="20261130181500 +0000" channel="Film.Thriller.al">
+    <title lang="en">Në kërkim të heronjve</title>
+    <desc lang="en">Në kërkim të heronjve -&gt; Në kërkim të heronjve | ipko</desc>
+  </programme>
+  <programme start="20261130181500 +0000" stop="20261130201000 +0000" channel="Film.Thriller.al">
+    <title lang="en">Britma e urrejtjes</title>
+    <desc lang="en">Britma e urrejtjes -&gt; Britma e urrejtjes | ipko</desc>
+  </programme>
+  <programme start="20261130201000 +0000" stop="20261130220500 +0000" channel="Film.Thriller.al">
+    <title lang="en">Masa ekstreme</title>
+    <desc lang="en">Masa ekstreme -&gt; Masa ekstreme | ipko</desc>
+  </programme>
+  <programme start="20261130220500 +0000" stop="20261201000500 +0000" channel="Film.Thriller.al">
+    <title lang="en">Virusi</title>
+    <desc lang="en">Virusi -&gt; Virusi | ipko</desc>
+  </programme>
+  <programme start="20261129222900 +0000" stop="20261130000900 +0000" channel="Film.Drame.al">
+    <title lang="en">December Boys</title>
+    <title lang="sq">Djemtë e dhjetorit</title>
+    <date>2007</date>
+    <desc lang="en">Djemtë e dhjetorit -&gt; December Boys 6.0/10 | ipko</desc>
+  </programme>
+  <programme start="20261130000900 +0000" stop="20261130021700 +0000" channel="Film.Drame.al">
+    <title lang="en">Deri në fund</title>
+    <desc lang="en">Deri në fund -&gt; Deri në fund | ipko</desc>
+  </programme>
+  <programme start="20261130021700 +0000" stop="20261130034900 +0000" channel="Film.Drame.al">
+    <title lang="en">I'll See You in My Dreams</title>
+    <title lang="sq">Do shihemi në ëndrra</title>
+    <date>2015</date>
+    <desc lang="en">Do shihemi në ëndrra -&gt; I'll See You in My Dreams 6.3/10 | ipko</desc>
+  </programme>
+  <programme start="20261130034900 +0000" stop="20261130052600 +0000" channel="Film.Drame.al">
+    <title lang="en">Medison</title>
+    <desc lang="en">Medison -&gt; Medison | ipko</desc>
+  </programme>
+  <programme start="20261130052600 +0000" stop="20261130070200 +0000" channel="Film.Drame.al">
+    <title lang="en">E bardha dhe e zeza</title>
+    <desc lang="en">E bardha dhe e zeza -&gt; E bardha dhe e zeza | ipko</desc>
+  </programme>
+  <programme start="20261130070200 +0000" stop="20261130083900 +0000" channel="Film.Drame.al">
+    <title lang="en">World’s Greatest Dad</title>
+    <title lang="sq">Babai më i mirë në botë</title>
+    <date>2009</date>
+    <desc lang="en">Babai më i mirë në botë -&gt; World’s Greatest Dad | ipko</desc>
+  </programme>
+  <programme start="20261130083900 +0000" stop="20261130101700 +0000" channel="Film.Drame.al">
+    <title lang="en">Kërkimi</title>
+    <desc lang="en">Kërkimi -&gt; Kërkimi | ipko</desc>
+  </programme>
+  <programme start="20261130101700 +0000" stop="20261130115000 +0000" channel="Film.Drame.al">
+    <title lang="en">Djali i mbarë</title>
+    <desc lang="en">Djali i mbarë -&gt; Djali i mbarë | ipko</desc>
+  </programme>
+  <programme start="20261130115000 +0000" stop="20261130133100 +0000" channel="Film.Drame.al">
+    <title lang="en">Jeta ose diçka e ngjashme</title>
+    <desc lang="en">Jeta ose diçka e ngjashme -&gt; Jeta ose diçka e ngjashme | ipko</desc>
+  </programme>
+  <programme start="20261130133100 +0000" stop="20261130150300 +0000" channel="Film.Drame.al">
+    <title lang="en">Nuk flas më</title>
+    <desc lang="en">Nuk flas më -&gt; Nuk flas më | ipko</desc>
+  </programme>
+  <programme start="20261130150300 +0000" stop="20261130172800 +0000" channel="Film.Drame.al">
+    <title lang="en">Margaret</title>
+    <desc lang="en">Margaret -&gt; Margaret | ipko</desc>
+  </programme>
+  <programme start="20261130172800 +0000" stop="20261130192400 +0000" channel="Film.Drame.al">
+    <title lang="en">Na ishte njëherë në Shangai</title>
+    <desc lang="en">Na ishte njëherë në Shangai -&gt; Na ishte njëherë në Shangai | ipko</desc>
+  </programme>
+  <programme start="20261130192400 +0000" stop="20261130210000 +0000" channel="Film.Drame.al">
+    <title lang="en">Këngë për ty</title>
+    <desc lang="en">Këngë për ty -&gt; Këngë për ty | ipko</desc>
+  </programme>
+  <programme start="20261130210000 +0000" stop="20261130224600 +0000" channel="Film.Drame.al">
+    <title lang="en">CBGB</title>
+    <date>2013</date>
+    <desc lang="en">CBGB -&gt; CBGB 6.4/10 | ipko</desc>
+  </programme>
+  <programme start="20261130224600 +0000" stop="20261201002600 +0000" channel="Film.Drame.al">
+    <title lang="en">Wish You Were Here</title>
+    <title lang="sq">Dashuri deri në frymën e fundit</title>
+    <date>2012</date>
+    <desc lang="en">Dashuri deri në frymën e fundit -&gt; Wish You Were Here | ipko</desc>
+  </programme>
+</tv>

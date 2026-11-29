@@ -1,0 +1,8 @@
+<sources>
+  <source type="gen_xmltv" channels="morafbi.channels.xml">
+    <description>Morafbi PL+DigitAlb (local)</description>
+    <url>file:///media/hdd/epg.xml</url>
+    <url>file:///media/usb/epg.xml</url>
+    <url>file:///tmp/epg.xml</url>
+  </source>
+</sources>

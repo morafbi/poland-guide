@@ -1,0 +1,21 @@
+<channels>
+  <channel id="HBO.pl">HBO Poland</channel>
+  <channel id="HBO2.pl">HBO 2 Poland</channel>
+  <channel id="HBO3.pl">HBO 3 Poland</channel>
+  <channel id="Cinemax.pl">Cinemax Poland</channel>
+  <channel id="Cinemax2.pl">Cinemax 2 Poland</channel>
+  <channel id="CanalPlusPremium.pl">CANAL+ Premium Poland</channel>
+  <channel id="CanalPlusFilm.pl">CANAL+ Film Poland</channel>
+  <channel id="CanalPlusSeriale.pl">CANAL+ Seriale Poland</channel>
+  <channel id="CanalPlus360.pl">CANAL+ 360 Poland</channel>
+  <channel id="AleKino.pl">Ale Kino+ Poland</channel>
+  <channel id="Film.Hits.HD.al">Film Hits HD</channel>
+  <channel id="Film.Aksion.al">Film Aksion</channel>
+  <channel id="Film.Komedi.al">Film Komedi</channel>
+  <channel id="Film.Autor.al">Film Autor</channel>
+  <channel id="Gold.HD.al">Gold HD</channel>
+  <channel id="Max.HD.al">Max HD</channel>
+  <channel id="Family.HD.al">Family HD</channel>
+  <channel id="Film.Thriller.al">Film Thriller</channel>
+  <channel id="Film.Drame.al">Film Drame</channel>
+</channels>
