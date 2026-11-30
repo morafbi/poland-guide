@@ -1,225 +1,33 @@
 HOTBIRD 13E (13.0E) - POLISH PREMIUM BOUQUET - ENGLISH ONLY GUIDE
-Sat: Hotbird 13F/13G 13.0E | Source: tvprofil.com/tvprogram daily via github.com/morafbi/poland-guide | Updated: 2026-11-29 v26.01 FIX tvprofil PL correct schedules
+Sat: Hotbird 13F/13G 13.0E | Source: tvprofil.com/tvprogram daily via github.com/morafbi/poland-guide | Updated: 2026-11-30 auto daily
 All titles in ENGLISH. Times = Cairo local (Poland +1h). For subtitle search use EN title.
 
 --- HBO Poland ---
 12284 H 27500 3/4 DVB-S2 8PSK SID 10510
-07:00 Upon Entry (2022)
-08:20 The Emoji Movie (2017)
-09:45 P.S. I Love You (2007)
-11:50 Eleanor the Great (2025)
-13:30 Fantastic Mr. Fox (2009)
-14:55 The Breadwinner (2026)
-16:35 La grazia (2025)
-18:45 Bohemian Rhapsody (2018)
-21:00 After the Hunt (2025)
-23:15 The Batman (2022)
-02:05 Snerting (2024)
-04:00 Pozłacany wiek 4, odc. 5
-05:00 On Swift Horses (2024)
 
 --- HBO 2 Poland ---
 11488 H 27500 5/6 DVB-S2 8PSK SID 5108
-07:00 DJ Ahmet (2025)
-08:35 Legend of the Boneknapper Dragon (2010)
-08:50 Noah (2014)
-11:05 Queen Rock Montreal: The IMAX Experience (2024)
-12:40 Blackkklansman (2018)
-14:50 Friedas Fall (2024)
-16:35 Scared Shrekless (2010)
-17:00 Problemista (2023)
-18:40 You're Cordially Invited (2025)
-20:30 The Fountain (2006)
-22:05 The Hangover Part III (2013)
-23:40 O Agente Secreto (2025)
-02:15 Nightbitch (2024)
-03:50 He Went That Way (2023)
-05:25 The Fountain (2006)
 
 --- HBO 3 Poland ---
 11488 H 27500 5/6 DVB-S2 8PSK SID 5113
-07:00 Król Artur: Legenda miecza
-09:05 Maze Runner: The Death Cure (2018)
-11:25 Rozwód 2, odc. 3, Night Moves
-11:50 Rozwód 2, odc. 3, Happy Now?
-12:25 Focus, kryminalna, Argentyna/USA 2015
-14:10 Kaskader
-16:15 Kolejna zwyczajna przysługa, czarna komedia, USA 2025
-18:15 Outlander 2, odc. 7, Krew z krwi
-19:15 Gorąca rywalizacja 1, odc. 3
-20:05 Amerykański zakładnik 1, odc. 4
-20:55 Pozłacany wiek 4, odc. 4, serial, kostiumowy
-22:00 Chętni na seks, odc. 6
-22:50 Nocny lot 2, odc. 3
-23:35 Nocny lot 2, odc. 4
-00:25 Hacks 5, odc. 7
-01:00 Hacks 5, odc. 8
-01:35 Mortal Kombat
-03:25 Mortal Kombat 2
-05:20 Chętni na seks, odc. 6
-06:10 Donald Trump - A Faking It Special (2020)
 
 --- Cinemax Poland ---
 11449 H 27500 5/6 DVB-S2 8PSK + mirror 12616 H
-07:00 American Made (2017)
-08:50 The Kidnapping of Arabella (2025)
-10:35 Total Recall (2012)
-12:30 Hore je nebo, v doline som ja (2024)
-14:05 Familiar Touch (2024)
-15:35 Rien à déclarer (2010)
-17:20 The Kidnapping of Arabella (2025)
-19:10 American Made (2017)
-21:00 Rocky V (1990)
-22:40 Kingsman: The Golden Circle (2017)
-01:00 Prawo ulicy: Undertow 2, odc. 5, serial kryminalny
-01:55 Prawo ulicy: All Prologue 2, odc. 6, serial kryminalny
-02:55 Slumdog Millionaire (2008)
-04:55 Hafekasi (2023)
-05:15 La lucha (2025)
-06:45 Nube (2023)
 
 --- Cinemax 2 Poland ---
 11449 H 27500 5/6 DVB-S2 8PSK
-07:00 Quai d'Orsay (2013)
-08:55 Eina (2023)
-09:20 Panoptikoni (2024)
-11:00 The Sparrow in the Chimney (2024)
-13:00 Liar Liar (1997)
-14:25 Nueve Reinas (2000)
-16:20 Soft Leaves (2025)
-18:00 Panoptikoni (2024)
-19:35 Quai d'Orsay (2013)
-21:30 White Snail (2025)
-23:25 Urchin (2025)
-01:05 Hamlet (2024)
-03:05 Foxcatcher (2014)
-05:20 Mikado (2024)
 
 --- CANAL+ Premium Poland ---
 11278 V 27500 3/4 DVB-S2 8PSK
-07:00 Łapu-Capu
-07:15 Fleak. Futrzak i ja
-08:35 Gracie & Pedro: Pets to the Rescue (2024)
-10:00 Woodwalkers 2 (2026)
-11:40 Yek tasadef sadeh (2025)
-13:25 Letters to Juliet (2010)
-15:10 The Office PL 6, odc. 7, Regan, mamy problem
-15:40 The Office PL 6, odc. 8, Podsumowanie kwartału
-16:10 C'était mieux demain (2025)
-17:55 Wstęp do meczu
-18:25 Legia Warszawa - Wieczysta Kraków, 16. kolejka Ekstraklasy
-20:35 Pompeii (2014)
-22:25 Shelter (2026)
-00:10 Drop (2025)
-01:45 Protector (2025)
-03:20 Wielka Warszawska (2025)
-05:10 Wolna krowa (2023)
-05:40 Rave (2024)
 
 --- CANAL+ Film Poland ---
 11411 H 27500 5/6 DVB-S2 8PSK
-07:00 Łapu-Capu
-07:15 Chopin, Chopin! (2025)
-09:25 Piece by Piece (2024)
-11:00 Łapu-Capu
-11:15 Liza: A Truly Terrific Absolutely True Story (2024)
-12:55 Fuks (1999)
-14:20 Arco (2025)
-15:45 The Three Musketeers (2011)
-17:35 Brat (2025)
-19:15 Peacock (2010)
-20:45 Łapu-Capu
-21:00 Brothers Under Fire (2026)
-22:40 The Killer (2024)
-00:40 Armor (2024)
-02:15 And Mrs (2024)
-04:05 To sie nie dzieje (2025)
-05:25 Zapiski smiertelnika (2025)
 
 --- CANAL+ Seriale Poland ---
 11411 H 27500 5/6 DVB-S2 8PSK
-10:50 Naruto 7, odc. 21, pogrzebana prawda
-11:20 Naruto 7, odc. 22, Czas, jaki pozostał
-11:50 Naruto 7, odc. 23, Blask gwiazdy
-12:20 Dzika fauna śródziemnomorska
-13:20 Łapu Capu
-13:45 The Office PL 3, odc. 4, Ono
-14:20 The Office PL 3, odc. 5, Wywiad
-14:55 The Office PL 3, odc. 6, Widzenie
-15:30 Naruto 7, odc. 24, Długi dzień Kiby
-16:00 Naruto 7, odc. 25, Onbaa
-16:30 Naruto 7, odc. 26, Śmiejący się Shino
-17:00 Polska z góry. Zamki, dworki, pałace, odc. 1, Mazowieckie
-17:30 Polska z góry. Zamki, dworki, pałace, odc. 2, Świętokrzyskie
-17:55 Polska z góry. Zamki, dworki, pałace, odc. 3, Warownie pogranicza
-18:25 Łapu Capu
-18:30 True Beauty, odc. 6
-19:45 Lovely Runner, odc. 6
-20:50 Łapu Capu
-21:00 S.W.A.T. 3, odc. 2
-21:45 S.W.A.T. 3, odc. 3
-22:30 Król, odc. 1
-23:45 Król, odc. 2
-01:00 Brygada, odc. 1
-01:55 Brygada, odc. 2
-02:55 Algorytm miłości 1, odc. 1
-03:30 Algorytm miłości 1, odc. 2
-04:05 Algorytm miłości 1, odc. 3
-04:40 Algorytm miłości 1, odc. 4
-05:15 Algorytm miłości 1, odc. 5
-05:45 Mały Grand Hotel, odc. 7, Uciekający pan młody
-06:05 Miasta rytm, odc. 8, Elbląg
 
 --- CANAL+ 360 Poland ---
 11411 H 27500 5/6 DVB-S2 8PSK
-07:00 Na pierwszym planie 2, odc. 4, Magda Wszołek
-08:00 Supersamoloty bojowe
-09:00 II wojna światowa w kolorze: największe bitwy 1, odc. 1
-10:00 Porzucona Ameryka 3, odc. 2
-11:00 Najbardziej ekstremalne miejsca na świecie 2, odc. 2, Przyroda
-12:00 Neymar: brazylijski numer jeden, sportowy
-13:10 Górnik Zabrze - Wisła Płock, 16. kolejka Ekstraklasy
-15:45 Futbolowa gorączka. Bitwa o Premier League
-16:45 Na krawędzi możliwości 1, odc. 9
-17:15 Na krawędzi możliwości 1, odc. 10
-18:00 Koleją przez świat 6, odc. 4
-19:00 Na straży 1, odc. 3
-19:30 Na straży 1, odc. 4
-20:00 Najbardziej ekstremalne miejsca na świecie 2, odc. 3, Życie na krawędzi
-21:00 Dzika Montana 1, odc. 4
-22:10 Kolacja z Gavinem Rossdale’em 1, odc. 2
-23:00 Kiler (1997)
-00:55 Na straży 1, odc. 4
-01:20 Hit the Mic - Zostań komentatorem!, Inne
-02:00 W trasie z Normanem Reedusem
-03:00 Anglia z góry. Stadiony 1, odc. 6
-03:40 Polowanie na Hitlera 1, odc. 2, Spisek wrześniowy
-04:45 NBA: Jeremy 1, odc. 3
-05:20 NBA: Jeremy 1, odc. 4
-06:00 Miasta rytm 2, odc. 16, Świnoujście
 
 --- Ale Kino+ Poland ---
 11411 H 27500 5/6 DVB-S2 8PSK
-07:00 Przerwa w nadawaniu, Program publicystyczny
-07:30 Polska z góry
-08:00 Czarna woda (2023)
-08:25 Grantchester 11, odc. 7
-09:25 Grantchester 11, odc. 8
-10:30 Storm (2022)
-12:20 Sprawa nierozwiązana 1, odc. 6
-12:50 Sprawa nierozwiązana 1, odc. 7
-13:20 Sprawa nierozwiązana 1, odc. 8
-13:50 Sprawa nierozwiązana 1, odc. 9
-14:20 Sprawa nierozwiązana 1, odc. 10
-14:50 Pies przed sądem
-16:30 Pęknięte lustro, Kryminał
-18:40 P.S. I Love You (2007)
-21:10 Crá. Torfowiska 1, odc. 1
-22:10 Crá. Torfowiska 1, odc. 2
-23:10 Crá. Torfowiska 1, odc. 3
-00:10 Crá. Torfowiska 1, odc. 4
-01:10 Crá. Torfowiska 1, odc. 5
-02:10 Crá. Torfowiska 1, odc. 6
-03:15 Król 1, odc. 5
-04:40 Żurek (2003)
-06:10 Belfer 3, odc. 5
